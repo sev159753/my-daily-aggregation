@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T13:02:01.339889+00:00",
+  "updated_at": "2026-12-05T06:08:44.329547+00:00",
   "sources": [
     {
       "name": "hackernews",
@@ -7,94 +7,94 @@
       "count": 15,
       "items": [
         {
-          "title": "How I almost found the eMudhra d=4 Private Key",
-          "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
-          "score": 167,
-          "by": "hannob"
+          "title": "My OpenAI Dot made a discovery without me asking",
+          "url": "https://echo.ls/dots-cwc/",
+          "score": 415,
+          "by": "maplet"
         },
         {
-          "title": "An OS with no threads: The Actor Model",
-          "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
-          "score": 98,
-          "by": "ingve"
+          "title": "What broke when I enabled PQC for Git and SSH",
+          "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+          "score": 30,
+          "by": "tukHelix"
         },
         {
-          "title": "Keeping HTTPS Connections Safe in Chrome",
-          "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
-          "score": 322,
-          "by": "arwt"
+          "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+          "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+          "score": 147,
+          "by": "xhevahir"
         },
         {
-          "title": "Avoiding embarrassment is getting expensive",
-          "url": "https://tornikeo.com/avoiding-embarrassment/",
-          "score": 167,
-          "by": "tornikeo"
+          "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+          "url": "https://an.dywa.ng/ecc.html",
+          "score": 844,
+          "by": "cbeuw"
         },
         {
-          "title": "Ask HN: What non-AI products are you working on?",
-          "url": "https://news.ycombinator.com/item?id=50760079",
-          "score": 12,
-          "by": "simonkk"
+          "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+          "url": "https://andonlabs.com/evals/mmm-bench",
+          "score": 51,
+          "by": "lukaspetersson"
         },
         {
-          "title": "How far behind are open-weight models?",
-          "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-          "score": 706,
-          "by": "ModelForge"
+          "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+          "url": "https://bspicesim.com/",
+          "score": 16,
+          "by": "zdw"
         },
         {
-          "title": "I quit big tech to build with AI",
-          "url": "https://drawsolve.com/blog/building-with-ai",
-          "score": 668,
-          "by": "James_Stryker_D"
+          "title": "Tinybrowser: A browser running directly in the browser",
+          "url": "https://tinybrowser.ericc.ch/",
+          "score": 79,
+          "by": "auraham"
         },
         {
-          "title": "Rex is now available to everyone",
-          "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
-          "score": 925,
-          "by": "kylebarron"
+          "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+          "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+          "score": 205,
+          "by": "lumpa"
         },
         {
-          "title": "Memtest86+ v9.10 adds NUMA support for multi-socket servers",
-          "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
-          "score": 110,
-          "by": "FiderHi"
+          "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+          "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+          "score": 138,
+          "by": "shinryuu"
         },
         {
-          "title": "Intellectual Debt After Generative AI",
-          "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-          "score": 227,
-          "by": "theanonymousone"
+          "title": "Into which trinitarian heresy hath ye fallen?",
+          "url": "https://blesswrong.com",
+          "score": 435,
+          "by": "rachelshu"
         },
         {
-          "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-          "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-          "score": 355,
-          "by": "bobbitybobob"
+          "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+          "url": "https://cleanyour.tv",
+          "score": 467,
+          "by": "kls0e"
         },
         {
-          "title": "Cloudflare will be fully post-quantum in 2027",
-          "url": "https://blog.cloudflare.com/project-quantum-leap/",
-          "score": 873,
-          "by": "jupenur"
+          "title": "Claude still falls for old jailbreak exploits",
+          "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+          "score": 338,
+          "by": "speckx"
         },
         {
-          "title": "Future of Software Is Open Source",
-          "url": "https://bexx.io/post/future-of-software-is-open-source/",
-          "score": 136,
-          "by": "bexxmodd"
+          "title": "Building Z86: Lessons from Implementing an Out-of-Order x86 CPU on FPGA",
+          "url": "https://nand2mario.github.io/posts/2026/z86/",
+          "score": 10,
+          "by": "wicket"
         },
         {
-          "title": "Qwen4-35B-A3B",
-          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-          "score": 788,
-          "by": "Philpax"
+          "title": "Pipedream Cybersecurity Incident",
+          "url": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
+          "score": 3,
+          "by": "xishi"
         },
         {
-          "title": "Post-quantum key exchange in Tailscale v1.106",
-          "url": "https://tailscale.com/blog/pqc-key-exchange",
-          "score": 455,
-          "by": "tatersolid"
+          "title": "Rare books destroyed in truck crash, upending Oakland man's future",
+          "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+          "score": 232,
+          "by": "gnabgib"
         }
       ]
     },
@@ -104,78 +104,78 @@
       "count": 15,
       "items": [
         {
-          "title": "山不再高 路不再长",
-          "url": "https://m.baidu.com/s?word=%E5%B1%B1%E4%B8%8D%E5%86%8D%E9%AB%98+%E8%B7%AF%E4%B8%8D%E5%86%8D%E9%95%BF&sa=fyb_news",
+          "title": "从党性入手 抓住作风问题本质",
+          "url": "https://m.baidu.com/s?word=%E4%BB%8E%E5%85%9A%E6%80%A7%E5%85%A5%E6%89%8B+%E6%8A%93%E4%BD%8F%E4%BD%9C%E9%A3%8E%E9%97%AE%E9%A2%98%E6%9C%AC%E8%B4%A8&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "钟睒睒捐100亿元股份建钱塘大学",
-          "url": "https://m.baidu.com/s?word=%E9%92%9F%E7%9D%92%E7%9D%92%E6%8D%90100%E4%BA%BF%E5%85%83%E8%82%A1%E4%BB%BD%E5%BB%BA%E9%92%B1%E5%A1%98%E5%A4%A7%E5%AD%A6&sa=fyb_news",
+          "title": "株洲 一株成名",
+          "url": "https://m.baidu.com/s?word=%E6%A0%AA%E6%B4%B2+%E4%B8%80%E6%A0%AA%E6%88%90%E5%90%8D&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "俄罗斯一处核中心发生严重意外",
-          "url": "https://m.baidu.com/s?word=%E4%BF%84%E7%BD%97%E6%96%AF%E4%B8%80%E5%A4%84%E6%A0%B8%E4%B8%AD%E5%BF%83%E5%8F%91%E7%94%9F%E4%B8%A5%E9%87%8D%E6%84%8F%E5%A4%96&sa=fyb_news",
+          "title": "短剧进入大改名时代",
+          "url": "https://m.baidu.com/s?word=%E7%9F%AD%E5%89%A7%E8%BF%9B%E5%85%A5%E5%A4%A7%E6%94%B9%E5%90%8D%E6%97%B6%E4%BB%A3&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "从“世界工厂”到“方案提供者”",
-          "url": "https://m.baidu.com/s?word=%E4%BB%8E%E2%80%9C%E4%B8%96%E7%95%8C%E5%B7%A5%E5%8E%82%E2%80%9D%E5%88%B0%E2%80%9C%E6%96%B9%E6%A1%88%E6%8F%90%E4%BE%9B%E8%80%85%E2%80%9D&sa=fyb_news",
+          "title": "全球首艘、刷新纪录！多领域获新突破",
+          "url": "https://m.baidu.com/s?word=%E5%85%A8%E7%90%83%E9%A6%96%E8%89%98%E3%80%81%E5%88%B7%E6%96%B0%E7%BA%AA%E5%BD%95%EF%BC%81%E5%A4%9A%E9%A2%86%E5%9F%9F%E8%8E%B7%E6%96%B0%E7%AA%81%E7%A0%B4&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "男子假扮女童隔空猥亵 获刑15年半",
-          "url": "https://m.baidu.com/s?word=%E7%94%B7%E5%AD%90%E5%81%87%E6%89%AE%E5%A5%B3%E7%AB%A5%E9%9A%94%E7%A9%BA%E7%8C%A5%E4%BA%B5+%E8%8E%B7%E5%88%9115%E5%B9%B4%E5%8D%8A&sa=fyb_news",
+          "title": "福建隧道事故死者主要为大巴车人员",
+          "url": "https://m.baidu.com/s?word=%E7%A6%8F%E5%BB%BA%E9%9A%A7%E9%81%93%E4%BA%8B%E6%95%85%E6%AD%BB%E8%80%85%E4%B8%BB%E8%A6%81%E4%B8%BA%E5%A4%A7%E5%B7%B4%E8%BD%A6%E4%BA%BA%E5%91%98&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "延长义务教育年限 向前延还是向后延",
-          "url": "https://m.baidu.com/s?word=%E5%BB%B6%E9%95%BF%E4%B9%89%E5%8A%A1%E6%95%99%E8%82%B2%E5%B9%B4%E9%99%90+%E5%90%91%E5%89%8D%E5%BB%B6%E8%BF%98%E6%98%AF%E5%90%91%E5%90%8E%E5%BB%B6&sa=fyb_news",
+          "title": "腾讯向员工致歉",
+          "url": "https://m.baidu.com/s?word=%E8%85%BE%E8%AE%AF%E5%90%91%E5%91%98%E5%B7%A5%E8%87%B4%E6%AD%89&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "又一型国产隐形战机要来了",
-          "url": "https://m.baidu.com/s?word=%E5%8F%88%E4%B8%80%E5%9E%8B%E5%9B%BD%E4%BA%A7%E9%9A%90%E5%BD%A2%E6%88%98%E6%9C%BA%E8%A6%81%E6%9D%A5%E4%BA%86&sa=fyb_news",
+          "title": "华人厨师纽约地铁被殴打 已宣告身亡",
+          "url": "https://m.baidu.com/s?word=%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E7%BA%BD%E7%BA%A6%E5%9C%B0%E9%93%81%E8%A2%AB%E6%AE%B4%E6%89%93+%E5%B7%B2%E5%AE%A3%E5%91%8A%E8%BA%AB%E4%BA%A1&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "降温可超20℃！多地气温大跳水",
-          "url": "https://m.baidu.com/s?word=%E9%99%8D%E6%B8%A9%E5%8F%AF%E8%B6%8520%E2%84%83%EF%BC%81%E5%A4%9A%E5%9C%B0%E6%B0%94%E6%B8%A9%E5%A4%A7%E8%B7%B3%E6%B0%B4&sa=fyb_news",
+          "title": "隧道起火该如何逃生",
+          "url": "https://m.baidu.com/s?word=%E9%9A%A7%E9%81%93%E8%B5%B7%E7%81%AB%E8%AF%A5%E5%A6%82%E4%BD%95%E9%80%83%E7%94%9F&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "十几元的苹果糖成冬日新晋顶流",
-          "url": "https://m.baidu.com/s?word=%E5%8D%81%E5%87%A0%E5%85%83%E7%9A%84%E8%8B%B9%E6%9E%9C%E7%B3%96%E6%88%90%E5%86%AC%E6%97%A5%E6%96%B0%E6%99%8B%E9%A1%B6%E6%B5%81&sa=fyb_news",
+          "title": "福建隧道车辆着火事故画面曝光",
+          "url": "https://m.baidu.com/s?word=%E7%A6%8F%E5%BB%BA%E9%9A%A7%E9%81%93%E8%BD%A6%E8%BE%86%E7%9D%80%E7%81%AB%E4%BA%8B%E6%95%85%E7%94%BB%E9%9D%A2%E6%9B%9D%E5%85%89&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "未来10年 孩子要往这些方向培养",
-          "url": "https://m.baidu.com/s?word=%E6%9C%AA%E6%9D%A510%E5%B9%B4+%E5%AD%A9%E5%AD%90%E8%A6%81%E5%BE%80%E8%BF%99%E4%BA%9B%E6%96%B9%E5%90%91%E5%9F%B9%E5%85%BB&sa=fyb_news",
+          "title": "鹰击20亮相 记者惊叹：这是能让看的吗",
+          "url": "https://m.baidu.com/s?word=%E9%B9%B0%E5%87%BB20%E4%BA%AE%E7%9B%B8+%E8%AE%B0%E8%80%85%E6%83%8A%E5%8F%B9%EF%BC%9A%E8%BF%99%E6%98%AF%E8%83%BD%E8%AE%A9%E7%9C%8B%E7%9A%84%E5%90%97&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "胡军儿子康康否认出道",
-          "url": "https://m.baidu.com/s?word=%E8%83%A1%E5%86%9B%E5%84%BF%E5%AD%90%E5%BA%B7%E5%BA%B7%E5%90%A6%E8%AE%A4%E5%87%BA%E9%81%93&sa=fyb_news",
+          "title": "混团世界杯：日本vs韩国",
+          "url": "https://m.baidu.com/s?word=%E6%B7%B7%E5%9B%A2%E4%B8%96%E7%95%8C%E6%9D%AF%EF%BC%9A%E6%97%A5%E6%9C%ACvs%E9%9F%A9%E5%9B%BD&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "金融监管部门要求提前退保系谣言",
-          "url": "https://m.baidu.com/s?word=%E9%87%91%E8%9E%8D%E7%9B%91%E7%AE%A1%E9%83%A8%E9%97%A8%E8%A6%81%E6%B1%82%E6%8F%90%E5%89%8D%E9%80%80%E4%BF%9D%E7%B3%BB%E8%B0%A3%E8%A8%80&sa=fyb_news",
+          "title": "日常接触购物小票会致癌？谣言",
+          "url": "https://m.baidu.com/s?word=%E6%97%A5%E5%B8%B8%E6%8E%A5%E8%A7%A6%E8%B4%AD%E7%89%A9%E5%B0%8F%E7%A5%A8%E4%BC%9A%E8%87%B4%E7%99%8C%EF%BC%9F%E8%B0%A3%E8%A8%80&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "安徽省委原书记卢荣景逝世",
-          "url": "https://m.baidu.com/s?word=%E5%AE%89%E5%BE%BD%E7%9C%81%E5%A7%94%E5%8E%9F%E4%B9%A6%E8%AE%B0%E5%8D%A2%E8%8D%A3%E6%99%AF%E9%80%9D%E4%B8%96&sa=fyb_news",
+          "title": "福建宁德福鼎隧道火情已扑灭",
+          "url": "https://m.baidu.com/s?word=%E7%A6%8F%E5%BB%BA%E5%AE%81%E5%BE%B7%E7%A6%8F%E9%BC%8E%E9%9A%A7%E9%81%93%E7%81%AB%E6%83%85%E5%B7%B2%E6%89%91%E7%81%AD&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "歼-10旱地拔葱太帅了",
-          "url": "https://m.baidu.com/s?word=%E6%AD%BC-10%E6%97%B1%E5%9C%B0%E6%8B%94%E8%91%B1%E5%A4%AA%E5%B8%85%E4%BA%86&sa=fyb_news",
+          "title": "男子自测HIV阳性隐瞒7年 母亲崩溃",
+          "url": "https://m.baidu.com/s?word=%E7%94%B7%E5%AD%90%E8%87%AA%E6%B5%8BHIV%E9%98%B3%E6%80%A7%E9%9A%90%E7%9E%927%E5%B9%B4+%E6%AF%8D%E4%BA%B2%E5%B4%A9%E6%BA%83&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "黄仁勋听证会遭炮轰 特朗普声援",
-          "url": "https://m.baidu.com/s?word=%E9%BB%84%E4%BB%81%E5%8B%8B%E5%90%AC%E8%AF%81%E4%BC%9A%E9%81%AD%E7%82%AE%E8%BD%B0+%E7%89%B9%E6%9C%97%E6%99%AE%E5%A3%B0%E6%8F%B4&sa=fyb_news",
+          "title": "女孩恋爱三年分手被“仅退款”",
+          "url": "https://m.baidu.com/s?word=%E5%A5%B3%E5%AD%A9%E6%81%8B%E7%88%B1%E4%B8%89%E5%B9%B4%E5%88%86%E6%89%8B%E8%A2%AB%E2%80%9C%E4%BB%85%E9%80%80%E6%AC%BE%E2%80%9D&sa=fyb_news",
           "hot": null
         }
       ]
@@ -186,79 +186,79 @@
       "count": 15,
       "items": [
         {
-          "title": "小林制药毒保健品已致数百人死亡",
-          "url": "https://s.weibo.com/weibo?q=%23小林制药毒保健品已致数百人死亡%23",
-          "hot": 1186186
+          "title": "沈海高速起火货车司机已被控制",
+          "url": "https://s.weibo.com/weibo?q=%23沈海高速起火货车司机已被控制%23",
+          "hot": 4364395
         },
         {
-          "title": "一诺回应休息",
-          "url": "https://s.weibo.com/weibo?q=%23一诺回应休息%23",
-          "hot": 871646
+          "title": "第一次看到抑郁症发病全过程",
+          "url": "https://s.weibo.com/weibo?q=%23第一次看到抑郁症发病全过程%23",
+          "hot": 1566398
         },
         {
-          "title": "一张用电表读出产业升级新空间",
-          "url": "https://s.weibo.com/weibo?q=%23一张用电表读出产业升级新空间%23",
-          "hot": 674175
+          "title": "当前中国经济问答",
+          "url": "https://s.weibo.com/weibo?q=%23当前中国经济问答%23",
+          "hot": 985109
         },
         {
-          "title": "加油时不要让一次加满",
-          "url": "https://s.weibo.com/weibo?q=%23加油时不要让一次加满%23",
-          "hot": 499347
+          "title": "抖音商城年终狂欢季好券超省心",
+          "url": "https://s.weibo.com/weibo?q=%23抖音商城年终狂欢季好券超省心%23",
+          "hot": 917201
         },
         {
-          "title": "加油加满和加200元有什么区别",
-          "url": "https://s.weibo.com/weibo?q=%23加油加满和加200元有什么区别%23",
-          "hot": 458982
+          "title": "尖叫之夜杨紫C位",
+          "url": "https://s.weibo.com/weibo?q=%23尖叫之夜杨紫C位%23",
+          "hot": 806403
         },
         {
-          "title": "白小纯青稚已和好",
-          "url": "https://s.weibo.com/weibo?q=%23白小纯青稚已和好%23",
-          "hot": 363498
+          "title": "12岁少年踩断华人厨师气管",
+          "url": "https://s.weibo.com/weibo?q=%2312岁少年踩断华人厨师气管%23",
+          "hot": 697379
         },
         {
-          "title": "参与助威兑换和平精英皮肤",
-          "url": "https://s.weibo.com/weibo?q=%23参与助威兑换和平精英皮肤%23",
-          "hot": 357038
+          "title": "腾讯向员工致歉",
+          "url": "https://s.weibo.com/weibo?q=%23腾讯向员工致歉%23",
+          "hot": 497820
         },
         {
-          "title": "KRX官宣Viper加盟",
-          "url": "https://s.weibo.com/weibo?q=%23KRX官宣Viper加盟%23",
-          "hot": 331195
+          "title": "体坛",
+          "url": "https://s.weibo.com/weibo?q=%23体坛%23",
+          "hot": 373153
         },
         {
-          "title": "九阳股份否认收购腾讯阿里",
-          "url": "https://s.weibo.com/weibo?q=%23九阳股份否认收购腾讯阿里%23",
-          "hot": 253901
+          "title": "尖叫之夜",
+          "url": "https://s.weibo.com/weibo?q=%23尖叫之夜%23",
+          "hot": 284537
         },
         {
-          "title": "两京十五日豆瓣分型",
-          "url": "https://s.weibo.com/weibo?q=%23两京十五日豆瓣分型%23",
-          "hot": 253726
+          "title": "唐嫣娜扎别试探了有市场",
+          "url": "https://s.weibo.com/weibo?q=%23唐嫣娜扎别试探了有市场%23",
+          "hot": 241063
         },
         {
-          "title": "今年爱奇艺的五部破万剧豆瓣分数",
-          "url": "https://s.weibo.com/weibo?q=%23今年爱奇艺的五部破万剧豆瓣分数%23",
-          "hot": 253552
+          "title": "日本小林制药给我们敲响了警钟",
+          "url": "https://s.weibo.com/weibo?q=%23日本小林制药给我们敲响了警钟%23",
+          "hot": 236243
         },
         {
-          "title": "曝后会友期制片人被领导骂了",
-          "url": "https://s.weibo.com/weibo?q=%23曝后会友期制片人被领导骂了%23",
-          "hot": 253318
+          "title": "老一辈吃尽时代红利的松弛感",
+          "url": "https://s.weibo.com/weibo?q=%23老一辈吃尽时代红利的松弛感%23",
+          "hot": 236191
         },
         {
-          "title": "电影院 消费降级",
-          "url": "https://s.weibo.com/weibo?q=%23电影院 消费降级%23",
-          "hot": 253166
+          "title": "疑似VOGUE另一个编辑聊天记录",
+          "url": "https://s.weibo.com/weibo?q=%23疑似VOGUE另一个编辑聊天记录%23",
+          "hot": 236116
         },
         {
-          "title": "妻子转卖亡夫4盒止痛药获刑6个月",
-          "url": "https://s.weibo.com/weibo?q=%23妻子转卖亡夫4盒止痛药获刑6个月%23",
-          "hot": 252929
+          "title": "VOGUE编辑自曝黑女星五年",
+          "url": "https://s.weibo.com/weibo?q=%23VOGUE编辑自曝黑女星五年%23",
+          "hot": 235873
         },
         {
-          "title": "白鹿鞋穿反了",
-          "url": "https://s.weibo.com/weibo?q=%23白鹿鞋穿反了%23",
-          "hot": 252759
+          "title": "霍启山娜然婚礼邀请函",
+          "url": "https://s.weibo.com/weibo?q=%23霍启山娜然婚礼邀请函%23",
+          "hot": 235844
         }
       ]
     }
