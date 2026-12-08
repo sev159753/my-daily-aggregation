@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T06:22:46.971309+00:00",
+  "updated_at": "2026-12-08T09:55:08.768618+00:00",
   "sources": [
     {
       "name": "hackernews",
@@ -7,94 +7,94 @@
       "count": 15,
       "items": [
         {
-          "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
-          "url": "https://chetaslua.github.io/pelican-ride/",
-          "score": 276,
-          "by": "FiderHi"
+          "title": "Ten years ago I asked HN for help",
+          "url": "https://news.ycombinator.com/item?id=50805617",
+          "score": 86,
+          "by": "throwAwayXYZ69"
         },
         {
-          "title": "Anonymous Lean proof of resolution of singularities",
-          "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
-          "score": 275,
-          "by": "fireflysentinel"
+          "title": "Thank You HN: Six Years of Mathematics",
+          "url": "https://news.ycombinator.com/item?id=50798828",
+          "score": 1035,
+          "by": "susam"
         },
         {
-          "title": "Making open-source models reliable research assistants for mathematicians",
-          "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-          "score": 844,
-          "by": "iamjs"
+          "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+          "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+          "score": 621,
+          "by": "acossta"
         },
         {
-          "title": "Hardware design rules you should never break",
-          "url": "https://predictabledesigns.com/hardware-design-rules-never-break/",
-          "score": 75,
-          "by": "teleforce"
+          "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+          "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+          "score": 253,
+          "by": "wglb"
         },
         {
-          "title": "FreeCAD 26.3 released, moving to three releases a year",
-          "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
-          "score": 58,
-          "by": "AlenaSato"
+          "title": "Ask HN: Is learning a waste of time?",
+          "url": "https://news.ycombinator.com/item?id=50797973",
+          "score": 703,
+          "by": "dylanhouli"
         },
         {
-          "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
-          "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
-          "score": 99,
-          "by": "eatitraw"
+          "title": "Finding a zero-day RCE in Zoom's custom video codec",
+          "url": "https://mrbruh.com/zoom/",
+          "score": 205,
+          "by": "mtlynch"
         },
         {
-          "title": "NSA weighing restrictions on AI-powered cryptography work",
-          "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-          "score": 259,
-          "by": "m-hodges"
+          "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+          "url": "https://zhoujingyu.com/nedo/",
+          "score": 119,
+          "by": "lnyan"
         },
         {
-          "title": "Cracking the cryptogram in a Zürich law firm's window",
-          "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
-          "score": 479,
-          "by": "thetrustworthy"
+          "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+          "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+          "score": 273,
+          "by": "talboren"
         },
         {
-          "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
-          "url": "https://github.com/matu6968/open-mt7601u-fw",
-          "score": 151,
-          "by": "mateusz6768"
+          "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+          "url": "https://news.ycombinator.com/item?id=50796504",
+          "score": 356,
+          "by": "nonethewiser"
         },
         {
-          "title": "I randomly started caring about coconut water",
-          "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
-          "score": 402,
-          "by": "mcbobgorge"
+          "title": "They are vibecoding in the field",
+          "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+          "score": 563,
+          "by": "nathanfig"
         },
         {
-          "title": "Visited Links Are Purple",
-          "url": "https://dbushell.com/2026/11/16/visited-links/",
-          "score": 24,
-          "by": "surprisetalk"
+          "title": "Wikipedia pageviews in R: statistics articles lost >50% of readers in 4 years",
+          "url": "https://datascienceplus.com/wikipedia-pageviews-in-r-statistics-articles-lost-more-than-half-their-readers-in-four-years/",
+          "score": 47,
+          "by": "kkk4seis"
         },
         {
-          "title": "The Arraylist That Never Moves",
-          "url": "https://shkhuz.github.io/blog/the-arraylist-that-never-moves.html",
-          "score": 28,
-          "by": "shkhuz"
+          "title": "Zeit AI (YC S24) is hiring a product engineer (London)",
+          "url": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
+          "score": 1,
+          "by": "mbornstein"
         },
         {
-          "title": "Show HN: German Enigma Machine Walkthrough",
-          "url": "https://raemond.com/enigma/",
-          "score": 109,
-          "by": "stingrae"
+          "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+          "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+          "score": 271,
+          "by": "magoghm"
         },
         {
-          "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
-          "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
-          "score": 294,
-          "by": "martin_hansen"
+          "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+          "url": "https://cohere.com/blog/transcribe-2",
+          "score": 362,
+          "by": "handfuloflight"
         },
         {
-          "title": "The Proof in the Code",
-          "url": "https://www.quantabooks.org/books/the-proof-in-the-code/",
-          "score": 19,
-          "by": "kristianpaul"
+          "title": "Chrome Prerendering Is Weird",
+          "url": "https://tombennet.dev/blog/chrome-prerendering-is-weird",
+          "score": 17,
+          "by": "bucket2015"
         }
       ]
     },
@@ -104,78 +104,78 @@
       "count": 15,
       "items": [
         {
-          "title": "为人民抒怀 为时代放歌",
-          "url": "https://m.baidu.com/s?word=%E4%B8%BA%E4%BA%BA%E6%B0%91%E6%8A%92%E6%80%80+%E4%B8%BA%E6%97%B6%E4%BB%A3%E6%94%BE%E6%AD%8C&sa=fyb_news",
+          "title": "为时代放歌 为人民抒怀 为民族铸魂",
+          "url": "https://m.baidu.com/s?word=%E4%B8%BA%E6%97%B6%E4%BB%A3%E6%94%BE%E6%AD%8C+%E4%B8%BA%E4%BA%BA%E6%B0%91%E6%8A%92%E6%80%80+%E4%B8%BA%E6%B0%91%E6%97%8F%E9%93%B8%E9%AD%82&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "官方证实：梁杰财是中国公民",
-          "url": "https://m.baidu.com/s?word=%E5%AE%98%E6%96%B9%E8%AF%81%E5%AE%9E%EF%BC%9A%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%98%AF%E4%B8%AD%E5%9B%BD%E5%85%AC%E6%B0%91&sa=fyb_news",
+          "title": "机票大跳水！从1355元降到400元",
+          "url": "https://m.baidu.com/s?word=%E6%9C%BA%E7%A5%A8%E5%A4%A7%E8%B7%B3%E6%B0%B4%EF%BC%81%E4%BB%8E1355%E5%85%83%E9%99%8D%E5%88%B0400%E5%85%83&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "中国航展开幕 直击飞行表演",
-          "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95%E5%BC%80%E5%B9%95+%E7%9B%B4%E5%87%BB%E9%A3%9E%E8%A1%8C%E8%A1%A8%E6%BC%94&sa=fyb_news",
+          "title": "黑人法官宽慰梁杰财案嫌犯引众怒",
+          "url": "https://m.baidu.com/s?word=%E9%BB%91%E4%BA%BA%E6%B3%95%E5%AE%98%E5%AE%BD%E6%85%B0%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%A1%88%E5%AB%8C%E7%8A%AF%E5%BC%95%E4%BC%97%E6%80%92&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "中国航展三十年的变与不变",
-          "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95%E4%B8%89%E5%8D%81%E5%B9%B4%E7%9A%84%E5%8F%98%E4%B8%8E%E4%B8%8D%E5%8F%98&sa=fyb_news",
+          "title": "二〇二六中国经济高频词",
+          "url": "https://m.baidu.com/s?word=%E4%BA%8C%E3%80%87%E4%BA%8C%E5%85%AD%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E9%AB%98%E9%A2%91%E8%AF%8D&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "特朗普回应华人厨师被殴身亡",
-          "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%E5%9B%9E%E5%BA%94%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E8%A2%AB%E6%AE%B4%E8%BA%AB%E4%BA%A1&sa=fyb_news",
+          "title": "中方回应“已要求2027具备攻台能力”",
+          "url": "https://m.baidu.com/s?word=%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E2%80%9C%E5%B7%B2%E8%A6%81%E6%B1%822027%E5%85%B7%E5%A4%87%E6%94%BB%E5%8F%B0%E8%83%BD%E5%8A%9B%E2%80%9D&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "107个快递薅光老人养老钱",
-          "url": "https://m.baidu.com/s?word=107%E4%B8%AA%E5%BF%AB%E9%80%92%E8%96%85%E5%85%89%E8%80%81%E4%BA%BA%E5%85%BB%E8%80%81%E9%92%B1&sa=fyb_news",
+          "title": "马斯克称将向梁杰财家属捐款",
+          "url": "https://m.baidu.com/s?word=%E9%A9%AC%E6%96%AF%E5%85%8B%E7%A7%B0%E5%B0%86%E5%90%91%E6%A2%81%E6%9D%B0%E8%B4%A2%E5%AE%B6%E5%B1%9E%E6%8D%90%E6%AC%BE&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "中央政治局会议研究2027年经济工作",
-          "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%A4%AE%E6%94%BF%E6%B2%BB%E5%B1%80%E4%BC%9A%E8%AE%AE%E7%A0%94%E7%A9%B62027%E5%B9%B4%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C&sa=fyb_news",
+          "title": "刘亦菲为梁杰财发声并捐款6万美元",
+          "url": "https://m.baidu.com/s?word=%E5%88%98%E4%BA%A6%E8%8F%B2%E4%B8%BA%E6%A2%81%E6%9D%B0%E8%B4%A2%E5%8F%91%E5%A3%B0%E5%B9%B6%E6%8D%90%E6%AC%BE6%E4%B8%87%E7%BE%8E%E5%85%83&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "沙特球员一脚踢飞老鼠染红",
-          "url": "https://m.baidu.com/s?word=%E6%B2%99%E7%89%B9%E7%90%83%E5%91%98%E4%B8%80%E8%84%9A%E8%B8%A2%E9%A3%9E%E8%80%81%E9%BC%A0%E6%9F%93%E7%BA%A2&sa=fyb_news",
+          "title": "特朗普：永远不会忘记日本偷袭珍珠港",
+          "url": "https://m.baidu.com/s?word=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E6%B0%B8%E8%BF%9C%E4%B8%8D%E4%BC%9A%E5%BF%98%E8%AE%B0%E6%97%A5%E6%9C%AC%E5%81%B7%E8%A2%AD%E7%8F%8D%E7%8F%A0%E6%B8%AF&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "“国家队”入市并非为了赚钱",
-          "url": "https://m.baidu.com/s?word=%E2%80%9C%E5%9B%BD%E5%AE%B6%E9%98%9F%E2%80%9D%E5%85%A5%E5%B8%82%E5%B9%B6%E9%9D%9E%E4%B8%BA%E4%BA%86%E8%B5%9A%E9%92%B1&sa=fyb_news",
+          "title": "鲁BC3986上的返乡人",
+          "url": "https://m.baidu.com/s?word=%E9%B2%81BC3986%E4%B8%8A%E7%9A%84%E8%BF%94%E4%B9%A1%E4%BA%BA&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "歼-35A拉出马赫环 演练实战动作",
-          "url": "https://m.baidu.com/s?word=%E6%AD%BC-35A%E6%8B%89%E5%87%BA%E9%A9%AC%E8%B5%AB%E7%8E%AF+%E6%BC%94%E7%BB%83%E5%AE%9E%E6%88%98%E5%8A%A8%E4%BD%9C&sa=fyb_news",
+          "title": "李子柒当选省文联副主席意味着什么",
+          "url": "https://m.baidu.com/s?word=%E6%9D%8E%E5%AD%90%E6%9F%92%E5%BD%93%E9%80%89%E7%9C%81%E6%96%87%E8%81%94%E5%89%AF%E4%B8%BB%E5%B8%AD%E6%84%8F%E5%91%B3%E7%9D%80%E4%BB%80%E4%B9%88&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "教育部：中小学幼儿园100%设置护学岗",
-          "url": "https://m.baidu.com/s?word=%E6%95%99%E8%82%B2%E9%83%A8%EF%BC%9A%E4%B8%AD%E5%B0%8F%E5%AD%A6%E5%B9%BC%E5%84%BF%E5%9B%AD100%25%E8%AE%BE%E7%BD%AE%E6%8A%A4%E5%AD%A6%E5%B2%97&sa=fyb_news",
+          "title": "钢铁侠扮演者无视华裔演员刘思慕",
+          "url": "https://m.baidu.com/s?word=%E9%92%A2%E9%93%81%E4%BE%A0%E6%89%AE%E6%BC%94%E8%80%85%E6%97%A0%E8%A7%86%E5%8D%8E%E8%A3%94%E6%BC%94%E5%91%98%E5%88%98%E6%80%9D%E6%85%95&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "“签到赚钱”？警惕养老类App诈骗",
-          "url": "https://m.baidu.com/s?word=%E2%80%9C%E7%AD%BE%E5%88%B0%E8%B5%9A%E9%92%B1%E2%80%9D%EF%BC%9F%E8%AD%A6%E6%83%95%E5%85%BB%E8%80%81%E7%B1%BBApp%E8%AF%88%E9%AA%97&sa=fyb_news",
+          "title": "警惕虚假天气信息、事故谣言",
+          "url": "https://m.baidu.com/s?word=%E8%AD%A6%E6%83%95%E8%99%9A%E5%81%87%E5%A4%A9%E6%B0%94%E4%BF%A1%E6%81%AF%E3%80%81%E4%BA%8B%E6%95%85%E8%B0%A3%E8%A8%80&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "江西萍乡爆燃事故致1人重伤1人轻伤",
-          "url": "https://m.baidu.com/s?word=%E6%B1%9F%E8%A5%BF%E8%90%8D%E4%B9%A1%E7%88%86%E7%87%83%E4%BA%8B%E6%95%85%E8%87%B41%E4%BA%BA%E9%87%8D%E4%BC%A41%E4%BA%BA%E8%BD%BB%E4%BC%A4&sa=fyb_news",
+          "title": "女子霸座：我养活128人凭啥跟我讲平等",
+          "url": "https://m.baidu.com/s?word=%E5%A5%B3%E5%AD%90%E9%9C%B8%E5%BA%A7%EF%BC%9A%E6%88%91%E5%85%BB%E6%B4%BB128%E4%BA%BA%E5%87%AD%E5%95%A5%E8%B7%9F%E6%88%91%E8%AE%B2%E5%B9%B3%E7%AD%89&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "遇害华人厨师家属募款已超370万美元",
-          "url": "https://m.baidu.com/s?word=%E9%81%87%E5%AE%B3%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E5%AE%B6%E5%B1%9E%E5%8B%9F%E6%AC%BE%E5%B7%B2%E8%B6%85370%E4%B8%87%E7%BE%8E%E5%85%83&sa=fyb_news",
+          "title": "杨幂脖子前倾遭吐槽",
+          "url": "https://m.baidu.com/s?word=%E6%9D%A8%E5%B9%82%E8%84%96%E5%AD%90%E5%89%8D%E5%80%BE%E9%81%AD%E5%90%90%E6%A7%BD&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "赵丽颖当年被问儿子暖还是羊绒暖",
-          "url": "https://m.baidu.com/s?word=%E8%B5%B5%E4%B8%BD%E9%A2%96%E5%BD%93%E5%B9%B4%E8%A2%AB%E9%97%AE%E5%84%BF%E5%AD%90%E6%9A%96%E8%BF%98%E6%98%AF%E7%BE%8A%E7%BB%92%E6%9A%96&sa=fyb_news",
+          "title": "四川警方通报茶楼持刀伤人案：2死4伤",
+          "url": "https://m.baidu.com/s?word=%E5%9B%9B%E5%B7%9D%E8%AD%A6%E6%96%B9%E9%80%9A%E6%8A%A5%E8%8C%B6%E6%A5%BC%E6%8C%81%E5%88%80%E4%BC%A4%E4%BA%BA%E6%A1%88%EF%BC%9A2%E6%AD%BB4%E4%BC%A4&sa=fyb_news",
           "hot": null
         }
       ]
@@ -186,79 +186,79 @@
       "count": 15,
       "items": [
         {
-          "title": "优衣库回应VOGUE穿搭挑战争议",
-          "url": "https://s.weibo.com/weibo?q=%23优衣库回应VOGUE穿搭挑战争议%23",
-          "hot": 1267892
+          "title": "麻枝准去世",
+          "url": "https://s.weibo.com/weibo?q=%23麻枝准去世%23",
+          "hot": 2120763
         },
         {
-          "title": "特朗普回应华人厨师被殴打后身亡",
-          "url": "https://s.weibo.com/weibo?q=%23特朗普回应华人厨师被殴打后身亡%23",
-          "hot": 1217323
+          "title": "马斯克将向梁杰财捐款",
+          "url": "https://s.weibo.com/weibo?q=%23马斯克将向梁杰财捐款%23",
+          "hot": 1521555
         },
         {
-          "title": "2026中国航展开幕",
-          "url": "https://s.weibo.com/weibo?q=%232026中国航展开幕%23",
-          "hot": 1089255
+          "title": "2026中国经济高频词",
+          "url": "https://s.weibo.com/weibo?q=%232026中国经济高频词%23",
+          "hot": 792392
         },
         {
-          "title": "中国航展上的人民空军",
-          "url": "https://s.weibo.com/weibo?q=%23中国航展上的人民空军%23",
-          "hot": 1088667
+          "title": "鸿星尔克重新定义零重力跑鞋",
+          "url": "https://s.weibo.com/weibo?q=%23鸿星尔克重新定义零重力跑鞋%23",
+          "hot": 785689
         },
         {
-          "title": "丞磊只发和王楚然合照引粉丝不满",
-          "url": "https://s.weibo.com/weibo?q=%23丞磊只发和王楚然合照引粉丝不满%23",
-          "hot": 1085330
+          "title": "原来眼睛生病了世界是这个样子",
+          "url": "https://s.weibo.com/weibo?q=%23原来眼睛生病了世界是这个样子%23",
+          "hot": 757111
         },
         {
-          "title": "女子被捂死扔下楼男友从无罪改判死缓",
-          "url": "https://s.weibo.com/weibo?q=%23女子被捂死扔下楼男友从无罪改判死缓%23",
-          "hot": 1020773
+          "title": "孩子被喂布洛芬2年确诊肾病综合征",
+          "url": "https://s.weibo.com/weibo?q=%23孩子被喂布洛芬2年确诊肾病综合征%23",
+          "hot": 671178
         },
         {
-          "title": "年前出考研成绩",
-          "url": "https://s.weibo.com/weibo?q=%23年前出考研成绩%23",
-          "hot": 858633
+          "title": "小罗伯特唐尼 无视刘思慕",
+          "url": "https://s.weibo.com/weibo?q=%23小罗伯特唐尼 无视刘思慕%23",
+          "hot": 656724
         },
         {
-          "title": "我们都是中国味合火人",
-          "url": "https://s.weibo.com/weibo?q=%23我们都是中国味合火人%23",
-          "hot": 587405
+          "title": "水溶性维生素多补没事系谣言",
+          "url": "https://s.weibo.com/weibo?q=%23水溶性维生素多补没事系谣言%23",
+          "hot": 589057
         },
         {
-          "title": "陈赫录制五哈第七次受伤",
-          "url": "https://s.weibo.com/weibo?q=%23陈赫录制五哈第七次受伤%23",
-          "hot": 576103
+          "title": "黑人法官宽慰梁杰财案嫌犯被要求撤职",
+          "url": "https://s.weibo.com/weibo?q=%23黑人法官宽慰梁杰财案嫌犯被要求撤职%23",
+          "hot": 576167
         },
         {
-          "title": "一名中国公民在纽约遇袭身亡",
-          "url": "https://s.weibo.com/weibo?q=%23一名中国公民在纽约遇袭身亡%23",
-          "hot": 561268
+          "title": "曝湖南卫视跨年演唱会嘉宾",
+          "url": "https://s.weibo.com/weibo?q=%23曝湖南卫视跨年演唱会嘉宾%23",
+          "hot": 463372
         },
         {
-          "title": "日媒称王楚钦彻底爆发",
-          "url": "https://s.weibo.com/weibo?q=%23日媒称王楚钦彻底爆发%23",
-          "hot": 529329
+          "title": "成都警方通报持刀伤人案致2死4伤",
+          "url": "https://s.weibo.com/weibo?q=%23成都警方通报持刀伤人案致2死4伤%23",
+          "hot": 433417
         },
         {
-          "title": "退婚未退20万彩礼女方称订婚时17岁",
-          "url": "https://s.weibo.com/weibo?q=%23退婚未退20万彩礼女方称订婚时17岁%23",
-          "hot": 508461
+          "title": "一中国公民日本横滨遇袭",
+          "url": "https://s.weibo.com/weibo?q=%23一中国公民日本横滨遇袭%23",
+          "hot": 375630
         },
         {
-          "title": "赵丽颖试岗经纪人私自加问题",
-          "url": "https://s.weibo.com/weibo?q=%23赵丽颖试岗经纪人私自加问题%23",
-          "hot": 502983
+          "title": "刘亦菲 永远怀念Jacky",
+          "url": "https://s.weibo.com/weibo?q=%23刘亦菲 永远怀念Jacky%23",
+          "hot": 372721
         },
         {
-          "title": "众星为纽约遇害华人厨师发声",
-          "url": "https://s.weibo.com/weibo?q=%23众星为纽约遇害华人厨师发声%23",
-          "hot": 498666
+          "title": "刘亦菲为梁杰财捐款",
+          "url": "https://s.weibo.com/weibo?q=%23刘亦菲为梁杰财捐款%23",
+          "hot": 365659
         },
         {
-          "title": "北京大雪隧道连环事故",
-          "url": "https://s.weibo.com/weibo?q=%23北京大雪隧道连环事故%23",
-          "hot": 486645
+          "title": "梁杰财遇害后其表弟表现令人佩服",
+          "url": "https://s.weibo.com/weibo?q=%23梁杰财遇害后其表弟表现令人佩服%23",
+          "hot": 356732
         }
       ]
     }
