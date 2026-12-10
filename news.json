@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T09:48:27.267838+00:00",
+  "updated_at": "2026-12-10T13:07:14.536013+00:00",
   "sources": [
     {
       "name": "hackernews",
@@ -7,94 +7,94 @@
       "count": 15,
       "items": [
         {
-          "title": "Anneal – Formal verification for Rust programs in Lean 4",
-          "url": "https://github.com/google/anneal",
-          "score": 308,
-          "by": "droidjj"
+          "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+          "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+          "score": 302,
+          "by": "hyperknot"
         },
         {
-          "title": "Nano Banana 3",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-          "score": 1065,
-          "by": "ollin"
+          "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+          "url": "https://maccus.fr/en/theta-danish-social-network/",
+          "score": 238,
+          "by": "qznc"
         },
         {
-          "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
-          "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
-          "score": 105,
-          "by": "datruck"
+          "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+          "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+          "score": 419,
+          "by": "janee"
         },
         {
-          "title": "The Intel 8087 chip: logarithm algorithms",
-          "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
-          "score": 53,
-          "by": "signa11"
+          "title": "Apple tests locking iPhone apps over missed device payments",
+          "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
+          "score": 87,
+          "by": "walterbell"
         },
         {
-          "title": "The 10 Levels of Shader Math",
-          "url": "https://fragcoord.xyz/t/tf1bv2g5",
-          "score": 42,
-          "by": "azhenley"
+          "title": "Qwen-SVG",
+          "url": "https://github.com/QwenLM/Qwen-SVG",
+          "score": 7,
+          "by": "theanonymousone"
         },
         {
-          "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-          "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-          "score": 876,
-          "by": "encyclopedism"
+          "title": "Run iOS 27 as an App on Android",
+          "url": "https://github.com/tiann/iDroid",
+          "score": 357,
+          "by": "jeswin"
         },
         {
-          "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-          "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-          "score": 344,
-          "by": "tptacek"
+          "title": "Programming Vehicles in Games",
+          "url": "https://wassimulator.com/blog/programming-vehicles-in-games",
+          "score": 6,
+          "by": "sph"
         },
         {
-          "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
-          "url": "https://twitter.com/paulmillr/status/2129049156719427881",
-          "score": 135,
-          "by": "tech234a"
+          "title": "Stolen ebike recovery, the FLIT way",
+          "url": "https://flit.bike/stolen-ebike-recovery-the-flit-way/",
+          "score": 77,
+          "by": "mark_undoio"
         },
         {
-          "title": "Vega",
-          "url": "https://www.nianticspatial.com/blog/vega",
-          "score": 405,
-          "by": "lnivlac"
+          "title": "The internet needs new locks. Don't let NSA pick them",
+          "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+          "score": 1167,
+          "by": "charlieok"
         },
         {
-          "title": "State of AI, 2026",
-          "url": "https://openrouter.ai/state-of-ai/2026",
-          "score": 467,
-          "by": "vinhnx"
+          "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+          "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
+          "score": 79,
+          "by": "romania1"
         },
         {
-          "title": "Building a networking switch ASIC chip",
-          "url": "https://essenceia.github.io/projects/expresso/",
-          "score": 47,
-          "by": "TanZeng"
+          "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
+          "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
+          "score": 131,
+          "by": "toomuchtodo"
         },
         {
-          "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
-          "url": "https://daemonless.io/",
-          "score": 53,
-          "by": "mr_person"
+          "title": "Why Postgres synchronous replication doesn't have to cost 3x",
+          "url": "https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x",
+          "score": 33,
+          "by": "tee-es-gee"
         },
         {
-          "title": "Why did big pharmaceutical companies abandon antibiotics?",
-          "url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
-          "score": 174,
-          "by": "Brajeshwar"
+          "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+          "url": "https://github.com/facebookresearch/universal-brain",
+          "score": 265,
+          "by": "wondersky"
         },
         {
-          "title": "Local LLM development is here?",
-          "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-          "score": 367,
-          "by": "mpweiher"
+          "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
+          "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
+          "score": 213,
+          "by": "LaurensBER"
         },
         {
-          "title": "Lapis Lazuli Found in Japan for First Time in Niigata",
-          "url": "https://japan-forward.com/lapis-lazuli-niigata-itoigawa-first-discovery/",
-          "score": 72,
-          "by": "bryanrasmussen"
+          "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+          "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+          "score": 195,
+          "by": "wondersky"
         }
       ]
     },
@@ -104,78 +104,78 @@
       "count": 15,
       "items": [
         {
-          "title": "总书记对文艺创作提出这些希望",
-          "url": "https://m.baidu.com/s?word=%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%AF%B9%E6%96%87%E8%89%BA%E5%88%9B%E4%BD%9C%E6%8F%90%E5%87%BA%E8%BF%99%E4%BA%9B%E5%B8%8C%E6%9C%9B&sa=fyb_news",
+          "title": "创新是引领发展的第一动力",
+          "url": "https://m.baidu.com/s?word=%E5%88%9B%E6%96%B0%E6%98%AF%E5%BC%95%E9%A2%86%E5%8F%91%E5%B1%95%E7%9A%84%E7%AC%AC%E4%B8%80%E5%8A%A8%E5%8A%9B&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "涉案金额超22亿 杨有林被执行死刑",
-          "url": "https://m.baidu.com/s?word=%E6%B6%89%E6%A1%88%E9%87%91%E9%A2%9D%E8%B6%8522%E4%BA%BF+%E6%9D%A8%E6%9C%89%E6%9E%97%E8%A2%AB%E6%89%A7%E8%A1%8C%E6%AD%BB%E5%88%91&sa=fyb_news",
+          "title": "中央定调：明年继续“国补”",
+          "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%A4%AE%E5%AE%9A%E8%B0%83%EF%BC%9A%E6%98%8E%E5%B9%B4%E7%BB%A7%E7%BB%AD%E2%80%9C%E5%9B%BD%E8%A1%A5%E2%80%9D&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "为什么中国车主喜欢又大又长的车",
-          "url": "https://m.baidu.com/s?word=%E4%B8%BA%E4%BB%80%E4%B9%88%E4%B8%AD%E5%9B%BD%E8%BD%A6%E4%B8%BB%E5%96%9C%E6%AC%A2%E5%8F%88%E5%A4%A7%E5%8F%88%E9%95%BF%E7%9A%84%E8%BD%A6&sa=fyb_news",
+          "title": "商务部副部长：我们想买 他们不卖",
+          "url": "https://m.baidu.com/s?word=%E5%95%86%E5%8A%A1%E9%83%A8%E5%89%AF%E9%83%A8%E9%95%BF%EF%BC%9A%E6%88%91%E4%BB%AC%E6%83%B3%E4%B9%B0+%E4%BB%96%E4%BB%AC%E4%B8%8D%E5%8D%96&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "30年航展 见证航空工业时代跨越",
-          "url": "https://m.baidu.com/s?word=30%E5%B9%B4%E8%88%AA%E5%B1%95+%E8%A7%81%E8%AF%81%E8%88%AA%E7%A9%BA%E5%B7%A5%E4%B8%9A%E6%97%B6%E4%BB%A3%E8%B7%A8%E8%B6%8A&sa=fyb_news",
+          "title": "中国加入世贸组织25周年",
+          "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%9B%BD%E5%8A%A0%E5%85%A5%E4%B8%96%E8%B4%B8%E7%BB%84%E7%BB%8725%E5%91%A8%E5%B9%B4&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "不让学生吃饱不配办学",
-          "url": "https://m.baidu.com/s?word=%E4%B8%8D%E8%AE%A9%E5%AD%A6%E7%94%9F%E5%90%83%E9%A5%B1%E4%B8%8D%E9%85%8D%E5%8A%9E%E5%AD%A6&sa=fyb_news",
+          "title": "中央定调 事关你的钱包",
+          "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%A4%AE%E5%AE%9A%E8%B0%83+%E4%BA%8B%E5%85%B3%E4%BD%A0%E7%9A%84%E9%92%B1%E5%8C%85&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "白敬亭4000万入局建筑装饰生意",
-          "url": "https://m.baidu.com/s?word=%E7%99%BD%E6%95%AC%E4%BA%AD4000%E4%B8%87%E5%85%A5%E5%B1%80%E5%BB%BA%E7%AD%91%E8%A3%85%E9%A5%B0%E7%94%9F%E6%84%8F&sa=fyb_news",
+          "title": "Kindle越卖越贵 年轻人为何买单",
+          "url": "https://m.baidu.com/s?word=Kindle%E8%B6%8A%E5%8D%96%E8%B6%8A%E8%B4%B5+%E5%B9%B4%E8%BD%BB%E4%BA%BA%E4%B8%BA%E4%BD%95%E4%B9%B0%E5%8D%95&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "“178厘米儿子不满14岁还得挂儿科”",
-          "url": "https://m.baidu.com/s?word=%E2%80%9C178%E5%8E%98%E7%B1%B3%E5%84%BF%E5%AD%90%E4%B8%8D%E6%BB%A114%E5%B2%81%E8%BF%98%E5%BE%97%E6%8C%82%E5%84%BF%E7%A7%91%E2%80%9D&sa=fyb_news",
+          "title": "适当提高退休人员基本养老金",
+          "url": "https://m.baidu.com/s?word=%E9%80%82%E5%BD%93%E6%8F%90%E9%AB%98%E9%80%80%E4%BC%91%E4%BA%BA%E5%91%98%E5%9F%BA%E6%9C%AC%E5%85%BB%E8%80%81%E9%87%91&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "银行卡里86万被异地转走 银行赔60万",
-          "url": "https://m.baidu.com/s?word=%E9%93%B6%E8%A1%8C%E5%8D%A1%E9%87%8C86%E4%B8%87%E8%A2%AB%E5%BC%82%E5%9C%B0%E8%BD%AC%E8%B5%B0+%E9%93%B6%E8%A1%8C%E8%B5%9460%E4%B8%87&sa=fyb_news",
+          "title": "百度集团将分红1.5亿美元",
+          "url": "https://m.baidu.com/s?word=%E7%99%BE%E5%BA%A6%E9%9B%86%E5%9B%A2%E5%B0%86%E5%88%86%E7%BA%A21.5%E4%BA%BF%E7%BE%8E%E5%85%83&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "梁杰财案嫌犯母亲法庭外大骂摄影师",
-          "url": "https://m.baidu.com/s?word=%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%A1%88%E5%AB%8C%E7%8A%AF%E6%AF%8D%E4%BA%B2%E6%B3%95%E5%BA%AD%E5%A4%96%E5%A4%A7%E9%AA%82%E6%91%84%E5%BD%B1%E5%B8%88&sa=fyb_news",
+          "title": "小米18起售价5499元",
+          "url": "https://m.baidu.com/s?word=%E5%B0%8F%E7%B1%B318%E8%B5%B7%E5%94%AE%E4%BB%B75499%E5%85%83&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "“风语者”仅剩一人",
-          "url": "https://m.baidu.com/s?word=%E2%80%9C%E9%A3%8E%E8%AF%AD%E8%80%85%E2%80%9D%E4%BB%85%E5%89%A9%E4%B8%80%E4%BA%BA&sa=fyb_news",
+          "title": "国乒男单总决赛2战2负",
+          "url": "https://m.baidu.com/s?word=%E5%9B%BD%E4%B9%92%E7%94%B7%E5%8D%95%E6%80%BB%E5%86%B3%E8%B5%9B2%E6%88%982%E8%B4%9F&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "华人被美航要求给白人让座最新进展",
-          "url": "https://m.baidu.com/s?word=%E5%8D%8E%E4%BA%BA%E8%A2%AB%E7%BE%8E%E8%88%AA%E8%A6%81%E6%B1%82%E7%BB%99%E7%99%BD%E4%BA%BA%E8%AE%A9%E5%BA%A7%E6%9C%80%E6%96%B0%E8%BF%9B%E5%B1%95&sa=fyb_news",
+          "title": "张萌质问马天宇为什么向公司艺人泄密",
+          "url": "https://m.baidu.com/s?word=%E5%BC%A0%E8%90%8C%E8%B4%A8%E9%97%AE%E9%A9%AC%E5%A4%A9%E5%AE%87%E4%B8%BA%E4%BB%80%E4%B9%88%E5%90%91%E5%85%AC%E5%8F%B8%E8%89%BA%E4%BA%BA%E6%B3%84%E5%AF%86&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "孕妇过安检会致胎儿畸形？谣言",
-          "url": "https://m.baidu.com/s?word=%E5%AD%95%E5%A6%87%E8%BF%87%E5%AE%89%E6%A3%80%E4%BC%9A%E8%87%B4%E8%83%8E%E5%84%BF%E7%95%B8%E5%BD%A2%EF%BC%9F%E8%B0%A3%E8%A8%80&sa=fyb_news",
+          "title": "网传“家电国补告急”不实",
+          "url": "https://m.baidu.com/s?word=%E7%BD%91%E4%BC%A0%E2%80%9C%E5%AE%B6%E7%94%B5%E5%9B%BD%E8%A1%A5%E5%91%8A%E6%80%A5%E2%80%9D%E4%B8%8D%E5%AE%9E&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "佟丽娅儿子吃糖葫芦需跳绳1000个",
-          "url": "https://m.baidu.com/s?word=%E4%BD%9F%E4%B8%BD%E5%A8%85%E5%84%BF%E5%AD%90%E5%90%83%E7%B3%96%E8%91%AB%E8%8A%A6%E9%9C%80%E8%B7%B3%E7%BB%B31000%E4%B8%AA&sa=fyb_news",
+          "title": "夫妻长期熬夜高压工作双双患癌",
+          "url": "https://m.baidu.com/s?word=%E5%A4%AB%E5%A6%BB%E9%95%BF%E6%9C%9F%E7%86%AC%E5%A4%9C%E9%AB%98%E5%8E%8B%E5%B7%A5%E4%BD%9C%E5%8F%8C%E5%8F%8C%E6%82%A3%E7%99%8C&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "现在的馒头界早已是next level",
-          "url": "https://m.baidu.com/s?word=%E7%8E%B0%E5%9C%A8%E7%9A%84%E9%A6%92%E5%A4%B4%E7%95%8C%E6%97%A9%E5%B7%B2%E6%98%AFnext+level&sa=fyb_news",
+          "title": "云南大叔8年用废铁手搓300多辆车",
+          "url": "https://m.baidu.com/s?word=%E4%BA%91%E5%8D%97%E5%A4%A7%E5%8F%948%E5%B9%B4%E7%94%A8%E5%BA%9F%E9%93%81%E6%89%8B%E6%90%93300%E5%A4%9A%E8%BE%86%E8%BD%A6&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "“卖导弹的小姐姐”又来中国航展了",
-          "url": "https://m.baidu.com/s?word=%E2%80%9C%E5%8D%96%E5%AF%BC%E5%BC%B9%E7%9A%84%E5%B0%8F%E5%A7%90%E5%A7%90%E2%80%9D%E5%8F%88%E6%9D%A5%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95%E4%BA%86&sa=fyb_news",
+          "title": "辞退互扇耳光老师舆论为何不买账",
+          "url": "https://m.baidu.com/s?word=%E8%BE%9E%E9%80%80%E4%BA%92%E6%89%87%E8%80%B3%E5%85%89%E8%80%81%E5%B8%88%E8%88%86%E8%AE%BA%E4%B8%BA%E4%BD%95%E4%B8%8D%E4%B9%B0%E8%B4%A6&sa=fyb_news",
           "hot": null
         }
       ]
@@ -186,79 +186,79 @@
       "count": 15,
       "items": [
         {
-          "title": "字节内部全员信",
-          "url": "https://s.weibo.com/weibo?q=%23字节内部全员信%23",
-          "hot": 1686436
+          "title": "夫妻长期凌晨1点睡觉先后患癌",
+          "url": "https://s.weibo.com/weibo?q=%23夫妻长期凌晨1点睡觉先后患癌%23",
+          "hot": 1703519
         },
         {
-          "title": "杨有林受贿22.14亿余元",
-          "url": "https://s.weibo.com/weibo?q=%23杨有林受贿22.14亿余元%23",
-          "hot": 1484682
+          "title": "适当提高退休人员基本养老金",
+          "url": "https://s.weibo.com/weibo?q=%23适当提高退休人员基本养老金%23",
+          "hot": 1272361
         },
         {
-          "title": "中国航展观众齐唱歌唱祖国",
-          "url": "https://s.weibo.com/weibo?q=%23中国航展观众齐唱歌唱祖国%23",
-          "hot": 829466
+          "title": "中国小镇遥控器硬控全球市场",
+          "url": "https://s.weibo.com/weibo?q=%23中国小镇遥控器硬控全球市场%23",
+          "hot": 716997
         },
         {
-          "title": "元旦可以请4休9",
-          "url": "https://s.weibo.com/weibo?q=%23元旦可以请4休9%23",
-          "hot": 734917
+          "title": "小米18今日发布",
+          "url": "https://s.weibo.com/weibo?q=%23小米18今日发布%23",
+          "hot": 684655
         },
         {
-          "title": "马航MH370可能坠落地",
-          "url": "https://s.weibo.com/weibo?q=%23马航MH370可能坠落地%23",
-          "hot": 611664
+          "title": "许飞承认王牌事件自己有主动性",
+          "url": "https://s.weibo.com/weibo?q=%23许飞承认王牌事件自己有主动性%23",
+          "hot": 587629
         },
         {
-          "title": "顺丰回应被曝明知骗局仍配合发货",
-          "url": "https://s.weibo.com/weibo?q=%23顺丰回应被曝明知骗局仍配合发货%23",
-          "hot": 450663
+          "title": "不能通过解聘老师来平息事端",
+          "url": "https://s.weibo.com/weibo?q=%23不能通过解聘老师来平息事端%23",
+          "hot": 368662
         },
         {
-          "title": "KSG一笙欢迎回家",
-          "url": "https://s.weibo.com/weibo?q=%23KSG一笙欢迎回家%23",
-          "hot": 372428
+          "title": "张萌质问马天宇为什么和公司艺人泄密",
+          "url": "https://s.weibo.com/weibo?q=%23张萌质问马天宇为什么和公司艺人泄密%23",
+          "hot": 368372
         },
         {
-          "title": "流浪地球 时间都去哪了",
-          "url": "https://s.weibo.com/weibo?q=%23流浪地球 时间都去哪了%23",
-          "hot": 347182
+          "title": "吉利银河M8限时先享价16.98万起",
+          "url": "https://s.weibo.com/weibo?q=%23吉利银河M8限时先享价16.98万起%23",
+          "hot": 367884
         },
         {
-          "title": "小米汽车 特斯拉",
-          "url": "https://s.weibo.com/weibo?q=%23小米汽车 特斯拉%23",
-          "hot": 342855
+          "title": "女子收420万彩礼离婚转移5套房",
+          "url": "https://s.weibo.com/weibo?q=%23女子收420万彩礼离婚转移5套房%23",
+          "hot": 363486
         },
         {
-          "title": "流浪地球3新角色",
-          "url": "https://s.weibo.com/weibo?q=%23流浪地球3新角色%23",
-          "hot": 338686
+          "title": "豆包向全国教师赠送6个月会员",
+          "url": "https://s.weibo.com/weibo?q=%23豆包向全国教师赠送6个月会员%23",
+          "hot": 360822
         },
         {
-          "title": "刘亦菲的三次发声",
-          "url": "https://s.weibo.com/weibo?q=%23刘亦菲的三次发声%23",
-          "hot": 326818
+          "title": "湖南卫视跨年阵容最新版",
+          "url": "https://s.weibo.com/weibo?q=%23湖南卫视跨年阵容最新版%23",
+          "hot": 358275
         },
         {
-          "title": "薛仁雅入驻微博",
-          "url": "https://s.weibo.com/weibo?q=%23薛仁雅入驻微博%23",
-          "hot": 319625
+          "title": "云初令",
+          "url": "https://s.weibo.com/weibo?q=%23云初令%23",
+          "hot": 357489
         },
         {
-          "title": "陶喆自述在美国经历过种族歧视",
-          "url": "https://s.weibo.com/weibo?q=%23陶喆自述在美国经历过种族歧视%23",
-          "hot": 310209
+          "title": "曝谷江山已婚",
+          "url": "https://s.weibo.com/weibo?q=%23曝谷江山已婚%23",
+          "hot": 355091
         },
         {
-          "title": "顺丰被曝明知骗局仍配合发货",
-          "url": "https://s.weibo.com/weibo?q=%23顺丰被曝明知骗局仍配合发货%23",
-          "hot": 294774
+          "title": "成龙不靠亚裔身份闯好莱坞",
+          "url": "https://s.weibo.com/weibo?q=%23成龙不靠亚裔身份闯好莱坞%23",
+          "hot": 350979
         },
         {
-          "title": "谢娜十年没联系张卫健",
-          "url": "https://s.weibo.com/weibo?q=%23谢娜十年没联系张卫健%23",
-          "hot": 290169
+          "title": "黄婷婷 满头白发很酷",
+          "url": "https://s.weibo.com/weibo?q=%23黄婷婷 满头白发很酷%23",
+          "hot": 348083
         }
       ]
     }
