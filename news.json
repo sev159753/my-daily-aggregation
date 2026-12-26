@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T04:44:43.947616+00:00",
+  "updated_at": "2026-12-26T04:41:39.055328+00:00",
   "sources": [
     {
       "name": "hackernews",
@@ -7,94 +7,94 @@
       "count": 15,
       "items": [
         {
-          "title": "Open-source AI backers are organizing for a Washington fight",
-          "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-          "score": 1237,
-          "by": "jorispeeters"
+          "title": "Freenet 1.0",
+          "url": "https://freenet.org/about/news/freenet-1-0/",
+          "score": 865,
+          "by": "theanonymousone"
         },
         {
-          "title": "What's New in Ruby 4.1",
-          "url": "https://nithinbekal.com/posts/ruby-4-1/",
-          "score": 54,
-          "by": "nithinbekal"
+          "title": "Ask HN: What fiction books have you been reading in 2026?",
+          "url": "https://news.ycombinator.com/item?id=51053147",
+          "score": 256,
+          "by": "floweronthehill"
         },
         {
-          "title": "Getting Started with Open Models",
-          "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-          "score": 842,
-          "by": "abalashov"
+          "title": "Thin NbP wires outperform copper in computer chips",
+          "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+          "score": 28,
+          "by": "rbanffy"
         },
         {
-          "title": "Backdoor in upstream anacron since Dec 2025",
-          "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-          "score": 410,
-          "by": "amlweems"
+          "title": "Inference Cooperative",
+          "url": "https://docs.inference.coop/",
+          "score": 318,
+          "by": "ntnsndr"
         },
         {
-          "title": "A full 0-click AirDrop chain from a TLS bug",
-          "url": "https://calif.io/research/airdrop",
-          "score": 202,
-          "by": "tech234a"
+          "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+          "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+          "score": 145,
+          "by": "tosh"
         },
         {
-          "title": "Zerotier Data Security Incident",
-          "url": "https://status.zerotier.com/posts/details/PEAUZTB",
-          "score": 36,
-          "by": "deepspace"
+          "title": "150 Years of the Telephone",
+          "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+          "score": 69,
+          "by": "sohkamyung"
         },
         {
-          "title": "Tell HN: Merry Christmas",
-          "url": "https://news.ycombinator.com/item?id=51039205",
-          "score": 1056,
-          "by": "Bluestein"
+          "title": "Evil Attractor States in LLMs",
+          "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+          "score": 139,
+          "by": "crab2"
         },
         {
-          "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-          "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-          "score": 451,
-          "by": "trollied"
+          "title": "In-browser STM32 bare metal Arduino-like IDE",
+          "url": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
+          "score": 19,
+          "by": "drozd"
         },
         {
-          "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-          "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-          "score": 730,
-          "by": "jacquesm"
+          "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+          "url": "https://github.com/daedlock/hyperbox",
+          "score": 144,
+          "by": "aiNohY6g"
         },
         {
-          "title": "The hard problem of consciousness doesn't correlate with anything",
-          "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
-          "score": 214,
-          "by": "paulpauper"
+          "title": "I Built a Ruby Compiler",
+          "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+          "score": 119,
+          "by": "azhenley"
         },
         {
-          "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
-          "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
-          "score": 220,
-          "by": "Jimmc414"
+          "title": "World's largest telescope dome perform its first half-turn",
+          "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+          "score": 102,
+          "by": "Tomte"
         },
         {
-          "title": "Roc is sans-io",
-          "url": "https://arjunbajaj.com/roc-is-sans-io/",
-          "score": 111,
-          "by": "arjunbajaj"
+          "title": "The Coming Technological Singularity, Vernor Vinge (1993)",
+          "url": "https://mindstalk.net/vinge/vinge-sing.html",
+          "score": 8,
+          "by": "thelastgallon"
         },
         {
-          "title": "Shellvetica",
-          "url": "https://eieio.games/shellvetica/",
-          "score": 1354,
-          "by": "samwho"
+          "title": "The Grug Brained Developer (2022)",
+          "url": "https://grugbrain.dev/",
+          "score": 606,
+          "by": "tosh"
         },
         {
-          "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
-          "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
-          "score": 150,
-          "by": "toomuchtodo"
+          "title": "A proposal for a new KDE design system",
+          "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+          "score": 132,
+          "by": "luyu_wu"
         },
         {
-          "title": "Show HN: Say Sans – see how English sounds",
-          "url": "https://adam.am/saysans/",
-          "score": 193,
-          "by": "adammiribyan"
+          "title": "Challenging projects every programmer should try (2019)",
+          "url": "https://austinhenley.com/blog/challengingprojects.html",
+          "score": 154,
+          "by": "azhenley"
         }
       ]
     },
@@ -104,78 +104,78 @@
       "count": 15,
       "items": [
         {
-          "title": "大食物观 让中国餐桌更丰盛",
-          "url": "https://m.baidu.com/s?word=%E5%A4%A7%E9%A3%9F%E7%89%A9%E8%A7%82+%E8%AE%A9%E4%B8%AD%E5%9B%BD%E9%A4%90%E6%A1%8C%E6%9B%B4%E4%B8%B0%E7%9B%9B&sa=fyb_news",
+          "title": "老百姓的事就是大事",
+          "url": "https://m.baidu.com/s?word=%E8%80%81%E7%99%BE%E5%A7%93%E7%9A%84%E4%BA%8B%E5%B0%B1%E6%98%AF%E5%A4%A7%E4%BA%8B&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "东北几乎全“紫”了",
-          "url": "https://m.baidu.com/s?word=%E4%B8%9C%E5%8C%97%E5%87%A0%E4%B9%8E%E5%85%A8%E2%80%9C%E7%B4%AB%E2%80%9D%E4%BA%86&sa=fyb_news",
+          "title": "车船税即将调整 你家车受影响吗",
+          "url": "https://m.baidu.com/s?word=%E8%BD%A6%E8%88%B9%E7%A8%8E%E5%8D%B3%E5%B0%86%E8%B0%83%E6%95%B4+%E4%BD%A0%E5%AE%B6%E8%BD%A6%E5%8F%97%E5%BD%B1%E5%93%8D%E5%90%97&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "“马车专业刚毕业 汽车已来了”",
-          "url": "https://m.baidu.com/s?word=%E2%80%9C%E9%A9%AC%E8%BD%A6%E4%B8%93%E4%B8%9A%E5%88%9A%E6%AF%95%E4%B8%9A+%E6%B1%BD%E8%BD%A6%E5%B7%B2%E6%9D%A5%E4%BA%86%E2%80%9D&sa=fyb_news",
+          "title": "妈妈陪读职高孩子 爸爸第一个反对",
+          "url": "https://m.baidu.com/s?word=%E5%A6%88%E5%A6%88%E9%99%AA%E8%AF%BB%E8%81%8C%E9%AB%98%E5%AD%A9%E5%AD%90+%E7%88%B8%E7%88%B8%E7%AC%AC%E4%B8%80%E4%B8%AA%E5%8F%8D%E5%AF%B9&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "城市更新近4.8万个项目落地",
-          "url": "https://m.baidu.com/s?word=%E5%9F%8E%E5%B8%82%E6%9B%B4%E6%96%B0%E8%BF%914.8%E4%B8%87%E4%B8%AA%E9%A1%B9%E7%9B%AE%E8%90%BD%E5%9C%B0&sa=fyb_news",
+          "title": "2026这些突破振奋人心",
+          "url": "https://m.baidu.com/s?word=2026%E8%BF%99%E4%BA%9B%E7%AA%81%E7%A0%B4%E6%8C%AF%E5%A5%8B%E4%BA%BA%E5%BF%83&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "A股",
-          "url": "https://m.baidu.com/s?word=A%E8%82%A1&sa=fyb_news",
+          "title": "22岁乡镇女教师厕所烧炭中毒身亡",
+          "url": "https://m.baidu.com/s?word=22%E5%B2%81%E4%B9%A1%E9%95%87%E5%A5%B3%E6%95%99%E5%B8%88%E5%8E%95%E6%89%80%E7%83%A7%E7%82%AD%E4%B8%AD%E6%AF%92%E8%BA%AB%E4%BA%A1&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "搞好股市也是捂好千家万户的钱袋子",
-          "url": "https://m.baidu.com/s?word=%E6%90%9E%E5%A5%BD%E8%82%A1%E5%B8%82%E4%B9%9F%E6%98%AF%E6%8D%82%E5%A5%BD%E5%8D%83%E5%AE%B6%E4%B8%87%E6%88%B7%E7%9A%84%E9%92%B1%E8%A2%8B%E5%AD%90&sa=fyb_news",
+          "title": "女生担心被哥嫂吃绝户提前立遗嘱",
+          "url": "https://m.baidu.com/s?word=%E5%A5%B3%E7%94%9F%E6%8B%85%E5%BF%83%E8%A2%AB%E5%93%A5%E5%AB%82%E5%90%83%E7%BB%9D%E6%88%B7%E6%8F%90%E5%89%8D%E7%AB%8B%E9%81%97%E5%98%B1&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "《后会友期》大结局",
-          "url": "https://m.baidu.com/s?word=%E3%80%8A%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E3%80%8B%E5%A4%A7%E7%BB%93%E5%B1%80&sa=fyb_news",
+          "title": "演员周连生去世",
+          "url": "https://m.baidu.com/s?word=%E6%BC%94%E5%91%98%E5%91%A8%E8%BF%9E%E7%94%9F%E5%8E%BB%E4%B8%96&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "医院通报15岁少年做CT摔落后身亡",
-          "url": "https://m.baidu.com/s?word=%E5%8C%BB%E9%99%A2%E9%80%9A%E6%8A%A515%E5%B2%81%E5%B0%91%E5%B9%B4%E5%81%9ACT%E6%91%94%E8%90%BD%E5%90%8E%E8%BA%AB%E4%BA%A1&sa=fyb_news",
+          "title": "舅舅出4万供上学 外甥毕业拒还钱",
+          "url": "https://m.baidu.com/s?word=%E8%88%85%E8%88%85%E5%87%BA4%E4%B8%87%E4%BE%9B%E4%B8%8A%E5%AD%A6+%E5%A4%96%E7%94%A5%E6%AF%95%E4%B8%9A%E6%8B%92%E8%BF%98%E9%92%B1&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "山东一个村一半人姓主父",
-          "url": "https://m.baidu.com/s?word=%E5%B1%B1%E4%B8%9C%E4%B8%80%E4%B8%AA%E6%9D%91%E4%B8%80%E5%8D%8A%E4%BA%BA%E5%A7%93%E4%B8%BB%E7%88%B6&sa=fyb_news",
+          "title": "安雯账号发讣告：丧事从简 谢绝吊唁",
+          "url": "https://m.baidu.com/s?word=%E5%AE%89%E9%9B%AF%E8%B4%A6%E5%8F%B7%E5%8F%91%E8%AE%A3%E5%91%8A%EF%BC%9A%E4%B8%A7%E4%BA%8B%E4%BB%8E%E7%AE%80+%E8%B0%A2%E7%BB%9D%E5%90%8A%E5%94%81&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "22岁女生痛经连吃6年布洛芬肾坏了",
-          "url": "https://m.baidu.com/s?word=22%E5%B2%81%E5%A5%B3%E7%94%9F%E7%97%9B%E7%BB%8F%E8%BF%9E%E5%90%836%E5%B9%B4%E5%B8%83%E6%B4%9B%E8%8A%AC%E8%82%BE%E5%9D%8F%E4%BA%86&sa=fyb_news",
+          "title": "总在凌晨2-4点醒可能是身体在求救",
+          "url": "https://m.baidu.com/s?word=%E6%80%BB%E5%9C%A8%E5%87%8C%E6%99%A82-4%E7%82%B9%E9%86%92%E5%8F%AF%E8%83%BD%E6%98%AF%E8%BA%AB%E4%BD%93%E5%9C%A8%E6%B1%82%E6%95%91&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "许飞厉娜不和好",
-          "url": "https://m.baidu.com/s?word=%E8%AE%B8%E9%A3%9E%E5%8E%89%E5%A8%9C%E4%B8%8D%E5%92%8C%E5%A5%BD&sa=fyb_news",
+          "title": "章子怡芭莎封面被吐槽像网红",
+          "url": "https://m.baidu.com/s?word=%E7%AB%A0%E5%AD%90%E6%80%A1%E8%8A%AD%E8%8E%8E%E5%B0%81%E9%9D%A2%E8%A2%AB%E5%90%90%E6%A7%BD%E5%83%8F%E7%BD%91%E7%BA%A2&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "“没挣到钱不带对象不准回”系恶搞",
-          "url": "https://m.baidu.com/s?word=%E2%80%9C%E6%B2%A1%E6%8C%A3%E5%88%B0%E9%92%B1%E4%B8%8D%E5%B8%A6%E5%AF%B9%E8%B1%A1%E4%B8%8D%E5%87%86%E5%9B%9E%E2%80%9D%E7%B3%BB%E6%81%B6%E6%90%9E&sa=fyb_news",
+          "title": "2027是无春年不宜婚嫁？专家辟谣",
+          "url": "https://m.baidu.com/s?word=2027%E6%98%AF%E6%97%A0%E6%98%A5%E5%B9%B4%E4%B8%8D%E5%AE%9C%E5%A9%9A%E5%AB%81%EF%BC%9F%E4%B8%93%E5%AE%B6%E8%BE%9F%E8%B0%A3&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "马斯克：日本正在走向衰亡",
-          "url": "https://m.baidu.com/s?word=%E9%A9%AC%E6%96%AF%E5%85%8B%EF%BC%9A%E6%97%A5%E6%9C%AC%E6%AD%A3%E5%9C%A8%E8%B5%B0%E5%90%91%E8%A1%B0%E4%BA%A1&sa=fyb_news",
+          "title": "乘客凌晨2点起床赶地铁22号线首发",
+          "url": "https://m.baidu.com/s?word=%E4%B9%98%E5%AE%A2%E5%87%8C%E6%99%A82%E7%82%B9%E8%B5%B7%E5%BA%8A%E8%B5%B6%E5%9C%B0%E9%93%8122%E5%8F%B7%E7%BA%BF%E9%A6%96%E5%8F%91&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "医保缴费最低年限 男30年女25年",
-          "url": "https://m.baidu.com/s?word=%E5%8C%BB%E4%BF%9D%E7%BC%B4%E8%B4%B9%E6%9C%80%E4%BD%8E%E5%B9%B4%E9%99%90+%E7%94%B730%E5%B9%B4%E5%A5%B325%E5%B9%B4&sa=fyb_news",
+          "title": "中国AI公司拒绝向Anthropic授权",
+          "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%9B%BDAI%E5%85%AC%E5%8F%B8%E6%8B%92%E7%BB%9D%E5%90%91Anthropic%E6%8E%88%E6%9D%83&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "京东2026年终奖公告",
-          "url": "https://m.baidu.com/s?word=%E4%BA%AC%E4%B8%9C2026%E5%B9%B4%E7%BB%88%E5%A5%96%E5%85%AC%E5%91%8A&sa=fyb_news",
+          "title": "李乃文事件要名单还是要反思",
+          "url": "https://m.baidu.com/s?word=%E6%9D%8E%E4%B9%83%E6%96%87%E4%BA%8B%E4%BB%B6%E8%A6%81%E5%90%8D%E5%8D%95%E8%BF%98%E6%98%AF%E8%A6%81%E5%8F%8D%E6%80%9D&sa=fyb_news",
           "hot": null
         }
       ]
@@ -186,79 +186,79 @@
       "count": 15,
       "items": [
         {
-          "title": "后会友期大结局",
-          "url": "https://s.weibo.com/weibo?q=%23后会友期大结局%23",
-          "hot": 2863462
+          "title": "中国人均每年吃巧克力不到100克",
+          "url": "https://s.weibo.com/weibo?q=%23中国人均每年吃巧克力不到100克%23",
+          "hot": 1091004
         },
         {
-          "title": "1.5cm肺结节2年后确诊肺癌",
-          "url": "https://s.weibo.com/weibo?q=%231.5cm肺结节2年后确诊肺癌%23",
-          "hot": 1240744
+          "title": "存储芯片价格或将反转",
+          "url": "https://s.weibo.com/weibo?q=%23存储芯片价格或将反转%23",
+          "hot": 767209
         },
         {
-          "title": "城市更新让老百姓住得更舒心",
-          "url": "https://s.weibo.com/weibo?q=%23城市更新让老百姓住得更舒心%23",
-          "hot": 827363
+          "title": "30项硬举措护航民营经济",
+          "url": "https://s.weibo.com/weibo?q=%2330项硬举措护航民营经济%23",
+          "hot": 638546
         },
         {
-          "title": "王楚然把金晨拉到大家中间",
-          "url": "https://s.weibo.com/weibo?q=%23王楚然把金晨拉到大家中间%23",
-          "hot": 811462
+          "title": "比亚迪第3000座闪充高速站",
+          "url": "https://s.weibo.com/weibo?q=%23比亚迪第3000座闪充高速站%23",
+          "hot": 596702
         },
         {
-          "title": "年终奖10万到账",
-          "url": "https://s.weibo.com/weibo?q=%23年终奖10万到账%23",
-          "hot": 753645
+          "title": "田曦薇张凌赫 脚尖摩挲",
+          "url": "https://s.weibo.com/weibo?q=%23田曦薇张凌赫 脚尖摩挲%23",
+          "hot": 525452
         },
         {
-          "title": "许飞厉娜没和好",
-          "url": "https://s.weibo.com/weibo?q=%23许飞厉娜没和好%23",
-          "hot": 742803
+          "title": "金价暴跌核心原因",
+          "url": "https://s.weibo.com/weibo?q=%23金价暴跌核心原因%23",
+          "hot": 415232
         },
         {
-          "title": "五大联赛足球年会",
-          "url": "https://s.weibo.com/weibo?q=%23五大联赛足球年会%23",
-          "hot": 728493
+          "title": "为啥有那么多人相信有假鸡蛋的原因",
+          "url": "https://s.weibo.com/weibo?q=%23为啥有那么多人相信有假鸡蛋的原因%23",
+          "hot": 331124
         },
         {
-          "title": "京东2026年终奖公告",
-          "url": "https://s.weibo.com/weibo?q=%23京东2026年终奖公告%23",
-          "hot": 723722
+          "title": "向野的我们这次真开播了",
+          "url": "https://s.weibo.com/weibo?q=%23向野的我们这次真开播了%23",
+          "hot": 277869
         },
         {
-          "title": "谷爱凌雕像今后不再公开展示",
-          "url": "https://s.weibo.com/weibo?q=%23谷爱凌雕像今后不再公开展示%23",
-          "hot": 687105
+          "title": "PEL",
+          "url": "https://s.weibo.com/weibo?q=%23PEL%23",
+          "hot": 275650
         },
         {
-          "title": "医院通报15岁少年做CT摔落后身亡",
-          "url": "https://s.weibo.com/weibo?q=%23医院通报15岁少年做CT摔落后身亡%23",
-          "hot": 672381
+          "title": "厉娜 想和好",
+          "url": "https://s.weibo.com/weibo?q=%23厉娜 想和好%23",
+          "hot": 262943
         },
         {
-          "title": "A股",
-          "url": "https://s.weibo.com/weibo?q=%23A股%23",
-          "hot": 577924
+          "title": "王昭君无双闪光海报",
+          "url": "https://s.weibo.com/weibo?q=%23王昭君无双闪光海报%23",
+          "hot": 258370
         },
         {
-          "title": "华为财经",
-          "url": "https://s.weibo.com/weibo?q=%23华为财经%23",
-          "hot": 563376
+          "title": "中国AI公司拒绝向Anthropic授权",
+          "url": "https://s.weibo.com/weibo?q=%23中国AI公司拒绝向Anthropic授权%23",
+          "hot": 249417
         },
         {
-          "title": "金晨团队让她不要再提节目了",
-          "url": "https://s.weibo.com/weibo?q=%23金晨团队让她不要再提节目了%23",
-          "hot": 557307
+          "title": "拆迁款487万不买房住酒店",
+          "url": "https://s.weibo.com/weibo?q=%23拆迁款487万不买房住酒店%23",
+          "hot": 248523
         },
         {
-          "title": "文吉儿疑似对厉娜说你好意思吗",
-          "url": "https://s.weibo.com/weibo?q=%23文吉儿疑似对厉娜说你好意思吗%23",
-          "hot": 537043
+          "title": "铜陵一企业火灾致4人死亡",
+          "url": "https://s.weibo.com/weibo?q=%23铜陵一企业火灾致4人死亡%23",
+          "hot": 247256
         },
         {
-          "title": "海底捞工作人员回应午餐肉像假的",
-          "url": "https://s.weibo.com/weibo?q=%23海底捞工作人员回应午餐肉像假的%23",
-          "hot": 523008
+          "title": "PEL刺激杯总决赛跳点",
+          "url": "https://s.weibo.com/weibo?q=%23PEL刺激杯总决赛跳点%23",
+          "hot": 246723
         }
       ]
     }
