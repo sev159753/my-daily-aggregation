@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T05:30:00.472538+00:00",
+  "updated_at": "2027-01-02T04:56:21.186590+00:00",
   "sources": [
     {
       "name": "hackernews",
@@ -7,94 +7,94 @@
       "count": 15,
       "items": [
         {
-          "title": "River-1-Base: 2.66T-parameter open-weight model",
-          "url": "https://river.ai/river-1-base",
-          "score": 711,
-          "by": "jasondavies"
+          "title": "Stewart Brand has died",
+          "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+          "score": 192,
+          "by": "loganfrederick"
         },
         {
-          "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
-          "url": "https://thelastshelf.org/",
-          "score": 106,
-          "by": "rzk"
+          "title": "Ask HN: What tools are you using to avoid AI lock in?",
+          "url": "https://news.ycombinator.com/item?id=51147014",
+          "score": 406,
+          "by": "newswangerd"
         },
         {
-          "title": "Brain scans show children with ADHD fall into 2 opposite neurological profiles",
-          "url": "https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles",
-          "score": 29,
-          "by": "downbad_"
+          "title": "2026 in LLMs: The year of tools in a loop",
+          "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+          "score": 113,
+          "by": "simonw"
         },
         {
-          "title": "The Joy of Kintsugi",
-          "url": "https://www.autodidacts.io/the-joy-of-kintsugi/",
-          "score": 20,
-          "by": "Curiositry"
+          "title": "TRELLIS.3",
+          "url": "https://microsoft.github.io/TRELLIS.3/",
+          "score": 742,
+          "by": "lasajar"
         },
         {
-          "title": "Squid reveal a different evolutionary route to complex nervous systems",
-          "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
-          "score": 26,
-          "by": "momentmaker"
+          "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+          "url": "https://ooopsie.dev/",
+          "score": 197,
+          "by": "mattgodbolt"
         },
         {
-          "title": "Claude Sift Beacon Evidence",
-          "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-          "score": 779,
-          "by": "saaaaaam"
+          "title": "StarCraft Ghost Full Game Restored (Mostly)",
+          "url": "https://ghost.hack.build",
+          "score": 7,
+          "by": "virgilvox"
         },
         {
-          "title": "Optimus Gen 3 plays soccer [video]",
-          "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
-          "score": 52,
-          "by": "holler"
+          "title": "Vim flaw allows Linux, macOS command execution when opening files",
+          "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+          "score": 171,
+          "by": "wondersky"
         },
         {
-          "title": "Bliss lies on the other side of boredom",
-          "url": "https://www.henrikkarlsson.xyz/p/boredom",
-          "score": 23,
-          "by": "saikatsg"
+          "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+          "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+          "score": 190,
+          "by": "ChrisArchitect"
         },
         {
-          "title": "Open Problems in History",
-          "url": "https://historyproblems.com/about",
-          "score": 125,
-          "by": "whythismatters"
+          "title": "What if the bottleneck is software demand, not supply?",
+          "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+          "score": 531,
+          "by": "lokicik"
         },
         {
-          "title": "Keeping SSH keys off my laptop",
-          "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
-          "score": 52,
-          "by": "taubek"
+          "title": "Detecting speech without AI in just 18 KiB of C",
+          "url": "https://arxiv.org/abs/2612.49265",
+          "score": 181,
+          "by": "freelaptops"
         },
         {
-          "title": "Grok 5",
-          "url": "https://spacexsi.com/news/grok-5",
-          "score": 841,
-          "by": "jdoliner"
+          "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+          "url": "https://www.petervijeh.com/projects/iran-strike",
+          "score": 174,
+          "by": "p-s-v"
         },
         {
-          "title": "TinyGo on a Macintosh Plus",
-          "url": "https://dave.cheney.net/tinygo-m68k/",
-          "score": 8,
-          "by": "davecheney"
+          "title": "Turn your Mermaid architecture into claymotion",
+          "url": "https://suvirbhargav.github.io/claymaid/",
+          "score": 53,
+          "by": "suvirb"
         },
         {
-          "title": "The Art of Spying",
-          "url": "https://engelsbergideas.com/essays/the-art-of-spying/",
-          "score": 14,
-          "by": "jger15"
+          "title": "OpenAudible has been discontinued",
+          "url": "https://openaudible.org/",
+          "score": 58,
+          "by": "lousando"
         },
         {
-          "title": "The $25B Eigenvector (2006) [pdf]",
-          "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
-          "score": 80,
-          "by": "jxmorris12"
+          "title": "Ask HN: What career will you switch to when AI replaces developers?",
+          "url": "https://news.ycombinator.com/item?id=51146328",
+          "score": 468,
+          "by": "DGAP"
         },
         {
-          "title": "1950s television – 6 channels, live streaming",
-          "url": "https://1950stelevision.com/",
-          "score": 16,
-          "by": "ggm"
+          "title": "Is there anything left in the dream of cold fusion?",
+          "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
+          "score": 81,
+          "by": "bcaulfield"
         }
       ]
     },
@@ -104,58 +104,58 @@
       "count": 15,
       "items": [
         {
-          "title": "感受家国同心的最美画卷",
-          "url": "https://m.baidu.com/s?word=%E6%84%9F%E5%8F%97%E5%AE%B6%E5%9B%BD%E5%90%8C%E5%BF%83%E7%9A%84%E6%9C%80%E7%BE%8E%E7%94%BB%E5%8D%B7&sa=fyb_news",
+          "title": "联接中外、沟通世界 讲好中国故事",
+          "url": "https://m.baidu.com/s?word=%E8%81%94%E6%8E%A5%E4%B8%AD%E5%A4%96%E3%80%81%E6%B2%9F%E9%80%9A%E4%B8%96%E7%95%8C+%E8%AE%B2%E5%A5%BD%E4%B8%AD%E5%9B%BD%E6%95%85%E4%BA%8B&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "新年贺词里提到哪些事",
-          "url": "https://m.baidu.com/s?word=%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E9%87%8C%E6%8F%90%E5%88%B0%E5%93%AA%E4%BA%9B%E4%BA%8B&sa=fyb_news",
+          "title": "以媒称评估认为伊朗最高领袖遇袭身亡",
+          "url": "https://m.baidu.com/s?word=%E4%BB%A5%E5%AA%92%E7%A7%B0%E8%AF%84%E4%BC%B0%E8%AE%A4%E4%B8%BA%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%E9%81%87%E8%A2%AD%E8%BA%AB%E4%BA%A1&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "129万抗癌针进医保 降价超100万",
-          "url": "https://m.baidu.com/s?word=129%E4%B8%87%E6%8A%97%E7%99%8C%E9%92%88%E8%BF%9B%E5%8C%BB%E4%BF%9D+%E9%99%8D%E4%BB%B7%E8%B6%85100%E4%B8%87&sa=fyb_news",
+          "title": "俄罗斯民众不畏严寒观看中国烟花",
+          "url": "https://m.baidu.com/s?word=%E4%BF%84%E7%BD%97%E6%96%AF%E6%B0%91%E4%BC%97%E4%B8%8D%E7%95%8F%E4%B8%A5%E5%AF%92%E8%A7%82%E7%9C%8B%E4%B8%AD%E5%9B%BD%E7%83%9F%E8%8A%B1&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "新年贺词金句来了",
-          "url": "https://m.baidu.com/s?word=%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E9%87%91%E5%8F%A5%E6%9D%A5%E4%BA%86&sa=fyb_news",
+          "title": "迎新文旅热力全开",
+          "url": "https://m.baidu.com/s?word=%E8%BF%8E%E6%96%B0%E6%96%87%E6%97%85%E7%83%AD%E5%8A%9B%E5%85%A8%E5%BC%80&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "六大跨年晚会收视出炉",
-          "url": "https://m.baidu.com/s?word=%E5%85%AD%E5%A4%A7%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A%E6%94%B6%E8%A7%86%E5%87%BA%E7%82%89&sa=fyb_news",
+          "title": "直击美以对伊朗联合军事行动",
+          "url": "https://m.baidu.com/s?word=%E7%9B%B4%E5%87%BB%E7%BE%8E%E4%BB%A5%E5%AF%B9%E4%BC%8A%E6%9C%97%E8%81%94%E5%90%88%E5%86%9B%E4%BA%8B%E8%A1%8C%E5%8A%A8&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "3.5亿台iPhone有危险？研究人员警告",
-          "url": "https://m.baidu.com/s?word=3.5%E4%BA%BF%E5%8F%B0iPhone%E6%9C%89%E5%8D%B1%E9%99%A9%EF%BC%9F%E7%A0%94%E7%A9%B6%E4%BA%BA%E5%91%98%E8%AD%A6%E5%91%8A&sa=fyb_news",
+          "title": "车厘子为啥变难吃了",
+          "url": "https://m.baidu.com/s?word=%E8%BD%A6%E5%8E%98%E5%AD%90%E4%B8%BA%E5%95%A5%E5%8F%98%E9%9A%BE%E5%90%83%E4%BA%86&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "44.9元洗两件羽绒服 坑惨了年轻人",
-          "url": "https://m.baidu.com/s?word=44.9%E5%85%83%E6%B4%97%E4%B8%A4%E4%BB%B6%E7%BE%BD%E7%BB%92%E6%9C%8D+%E5%9D%91%E6%83%A8%E4%BA%86%E5%B9%B4%E8%BD%BB%E4%BA%BA&sa=fyb_news",
+          "title": "美军公布向伊朗投放“炸弹之母”画面",
+          "url": "https://m.baidu.com/s?word=%E7%BE%8E%E5%86%9B%E5%85%AC%E5%B8%83%E5%90%91%E4%BC%8A%E6%9C%97%E6%8A%95%E6%94%BE%E2%80%9C%E7%82%B8%E5%BC%B9%E4%B9%8B%E6%AF%8D%E2%80%9D%E7%94%BB%E9%9D%A2&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "中方：坚决反对美汽车法案 将反制",
-          "url": "https://m.baidu.com/s?word=%E4%B8%AD%E6%96%B9%EF%BC%9A%E5%9D%9A%E5%86%B3%E5%8F%8D%E5%AF%B9%E7%BE%8E%E6%B1%BD%E8%BD%A6%E6%B3%95%E6%A1%88+%E5%B0%86%E5%8F%8D%E5%88%B6&sa=fyb_news",
+          "title": "国补退出后部分手机降价千元",
+          "url": "https://m.baidu.com/s?word=%E5%9B%BD%E8%A1%A5%E9%80%80%E5%87%BA%E5%90%8E%E9%83%A8%E5%88%86%E6%89%8B%E6%9C%BA%E9%99%8D%E4%BB%B7%E5%8D%83%E5%85%83&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "跨年夜游本昌账号突然更新 网友刷屏",
-          "url": "https://m.baidu.com/s?word=%E8%B7%A8%E5%B9%B4%E5%A4%9C%E6%B8%B8%E6%9C%AC%E6%98%8C%E8%B4%A6%E5%8F%B7%E7%AA%81%E7%84%B6%E6%9B%B4%E6%96%B0+%E7%BD%91%E5%8F%8B%E5%88%B7%E5%B1%8F&sa=fyb_news",
+          "title": "贾玲 如果把我换成马丽呢",
+          "url": "https://m.baidu.com/s?word=%E8%B4%BE%E7%8E%B2+%E5%A6%82%E6%9E%9C%E6%8A%8A%E6%88%91%E6%8D%A2%E6%88%90%E9%A9%AC%E4%B8%BD%E5%91%A2&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "“把身边人牵紧一点”",
-          "url": "https://m.baidu.com/s?word=%E2%80%9C%E6%8A%8A%E8%BA%AB%E8%BE%B9%E4%BA%BA%E7%89%B5%E7%B4%A7%E4%B8%80%E7%82%B9%E2%80%9D&sa=fyb_news",
+          "title": "跨年夜1.5万一晚的酒店都被订光了",
+          "url": "https://m.baidu.com/s?word=%E8%B7%A8%E5%B9%B4%E5%A4%9C1.5%E4%B8%87%E4%B8%80%E6%99%9A%E7%9A%84%E9%85%92%E5%BA%97%E9%83%BD%E8%A2%AB%E8%AE%A2%E5%85%89%E4%BA%86&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "亦风再谈当年遭遇盗猎者：我没有逃跑",
-          "url": "https://m.baidu.com/s?word=%E4%BA%A6%E9%A3%8E%E5%86%8D%E8%B0%88%E5%BD%93%E5%B9%B4%E9%81%AD%E9%81%87%E7%9B%97%E7%8C%8E%E8%80%85%EF%BC%9A%E6%88%91%E6%B2%A1%E6%9C%89%E9%80%83%E8%B7%91&sa=fyb_news",
+          "title": "微醺的姐 自信的超 憋笑的妹",
+          "url": "https://m.baidu.com/s?word=%E5%BE%AE%E9%86%BA%E7%9A%84%E5%A7%90+%E8%87%AA%E4%BF%A1%E7%9A%84%E8%B6%85+%E6%86%8B%E7%AC%91%E7%9A%84%E5%A6%B9&sa=fyb_news",
           "hot": null
         },
         {
@@ -164,18 +164,18 @@
           "hot": null
         },
         {
-          "title": "县委书记的爱好别让全县买单",
-          "url": "https://m.baidu.com/s?word=%E5%8E%BF%E5%A7%94%E4%B9%A6%E8%AE%B0%E7%9A%84%E7%88%B1%E5%A5%BD%E5%88%AB%E8%AE%A9%E5%85%A8%E5%8E%BF%E4%B9%B0%E5%8D%95&sa=fyb_news",
+          "title": "美国以色列再袭伊朗 为何是现在",
+          "url": "https://m.baidu.com/s?word=%E7%BE%8E%E5%9B%BD%E4%BB%A5%E8%89%B2%E5%88%97%E5%86%8D%E8%A2%AD%E4%BC%8A%E6%9C%97+%E4%B8%BA%E4%BD%95%E6%98%AF%E7%8E%B0%E5%9C%A8&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "被税务部门点名催税的潘张欣现身了",
-          "url": "https://m.baidu.com/s?word=%E8%A2%AB%E7%A8%8E%E5%8A%A1%E9%83%A8%E9%97%A8%E7%82%B9%E5%90%8D%E5%82%AC%E7%A8%8E%E7%9A%84%E6%BD%98%E5%BC%A0%E6%AC%A3%E7%8E%B0%E8%BA%AB%E4%BA%86&sa=fyb_news",
+          "title": "伊朗发动猛烈反击",
+          "url": "https://m.baidu.com/s?word=%E4%BC%8A%E6%9C%97%E5%8F%91%E5%8A%A8%E7%8C%9B%E7%83%88%E5%8F%8D%E5%87%BB&sa=fyb_news",
           "hot": null
         },
         {
-          "title": "被橘子海日出治愈了",
-          "url": "https://m.baidu.com/s?word=%E8%A2%AB%E6%A9%98%E5%AD%90%E6%B5%B7%E6%97%A5%E5%87%BA%E6%B2%BB%E6%84%88%E4%BA%86&sa=fyb_news",
+          "title": "伊朗前最高安全官员遇袭身亡",
+          "url": "https://m.baidu.com/s?word=%E4%BC%8A%E6%9C%97%E5%89%8D%E6%9C%80%E9%AB%98%E5%AE%89%E5%85%A8%E5%AE%98%E5%91%98%E9%81%87%E8%A2%AD%E8%BA%AB%E4%BA%A1&sa=fyb_news",
           "hot": null
         }
       ]
@@ -186,79 +186,79 @@
       "count": 15,
       "items": [
         {
-          "title": "2027新年贺词",
-          "url": "https://s.weibo.com/weibo?q=%232027新年贺词%23",
-          "hot": 1013017
+          "title": "以色列声称伊朗最高领袖已身亡",
+          "url": "https://s.weibo.com/weibo?q=%23以色列声称伊朗最高领袖已身亡%23",
+          "hot": 1664330
         },
         {
-          "title": "安徽卫视跨年主持人演员观众都是AI",
-          "url": "https://s.weibo.com/weibo?q=%23安徽卫视跨年主持人演员观众都是AI%23",
-          "hot": 935752
+          "title": "韩国人在海底捞0元吃番茄锅",
+          "url": "https://s.weibo.com/weibo?q=%23韩国人在海底捞0元吃番茄锅%23",
+          "hot": 1132634
         },
         {
-          "title": "新年贺词温暖人心凝聚奋进力量",
-          "url": "https://s.weibo.com/weibo?q=%23新年贺词温暖人心凝聚奋进力量%23",
-          "hot": 566636
+          "title": "新年第一缕晨光里的暖心守护",
+          "url": "https://s.weibo.com/weibo?q=%23新年第一缕晨光里的暖心守护%23",
+          "hot": 1129100
         },
         {
-          "title": "上美团外卖喝新年的第一杯奶茶",
-          "url": "https://s.weibo.com/weibo?q=%23上美团外卖喝新年的第一杯奶茶%23",
-          "hot": 468076
+          "title": "张靓颖三国志战略版主题曲上线",
+          "url": "https://s.weibo.com/weibo?q=%23张靓颖三国志战略版主题曲上线%23",
+          "hot": 1128617
         },
         {
-          "title": "车厘子自由了但不好吃了",
-          "url": "https://s.weibo.com/weibo?q=%23车厘子自由了但不好吃了%23",
-          "hot": 320234
+          "title": "美军公布向伊朗投放炸弹之母画面",
+          "url": "https://s.weibo.com/weibo?q=%23美军公布向伊朗投放炸弹之母画面%23",
+          "hot": 1127677
         },
         {
-          "title": "跨年演唱会各卫视收视率",
-          "url": "https://s.weibo.com/weibo?q=%23跨年演唱会各卫视收视率%23",
-          "hot": 278076
+          "title": "沈腾贾玲疯了",
+          "url": "https://s.weibo.com/weibo?q=%23沈腾贾玲疯了%23",
+          "hot": 831437
         },
         {
-          "title": "邓超 新浪微博啥意思嘛",
-          "url": "https://s.weibo.com/weibo?q=%23邓超 新浪微博啥意思嘛%23",
-          "hot": 277969
+          "title": "一夜之间伊朗发生了什么",
+          "url": "https://s.weibo.com/weibo?q=%23一夜之间伊朗发生了什么%23",
+          "hot": 700572
         },
         {
-          "title": "新年启新程识谣守清朗",
-          "url": "https://s.weibo.com/weibo?q=%23新年启新程识谣守清朗%23",
-          "hot": 277873
+          "title": "新年快乐",
+          "url": "https://s.weibo.com/weibo?q=%23新年快乐%23",
+          "hot": 585503
         },
         {
-          "title": "鸿蒙智行12月交付量",
-          "url": "https://s.weibo.com/weibo?q=%23鸿蒙智行12月交付量%23",
-          "hot": 277864
+          "title": "美顺与长生原著 吓人",
+          "url": "https://s.weibo.com/weibo?q=%23美顺与长生原著 吓人%23",
+          "hot": 563585
         },
         {
-          "title": "马天宇面对白小纯青稚都没空内耗了",
-          "url": "https://s.weibo.com/weibo?q=%23马天宇面对白小纯青稚都没空内耗了%23",
-          "hot": 277740
+          "title": "睡眠时间过严或有损大脑",
+          "url": "https://s.weibo.com/weibo?q=%23睡眠时间过严或有损大脑%23",
+          "hot": 389418
         },
         {
-          "title": "麦当劳刮刮乐",
-          "url": "https://s.weibo.com/weibo?q=%23麦当劳刮刮乐%23",
-          "hot": 277471
+          "title": "美顺跟luke和黄亦玫差不多大",
+          "url": "https://s.weibo.com/weibo?q=%23美顺跟luke和黄亦玫差不多大%23",
+          "hot": 342937
         },
         {
-          "title": "新年贺词提到了六张网",
-          "url": "https://s.weibo.com/weibo?q=%23新年贺词提到了六张网%23",
-          "hot": 277412
+          "title": "跨年舞台TOP1",
+          "url": "https://s.weibo.com/weibo?q=%23跨年舞台TOP1%23",
+          "hot": 342237
         },
         {
-          "title": "汤晶媚工作室明涵孙怡",
-          "url": "https://s.weibo.com/weibo?q=%23汤晶媚工作室明涵孙怡%23",
-          "hot": 277159
+          "title": "哈梅内伊",
+          "url": "https://s.weibo.com/weibo?q=%23哈梅内伊%23",
+          "hot": 338988
         },
         {
-          "title": "申留真出车祸",
-          "url": "https://s.weibo.com/weibo?q=%23申留真出车祸%23",
-          "hot": 277028
+          "title": "马天宇提着张萌的裙子入场这段好绝",
+          "url": "https://s.weibo.com/weibo?q=%23马天宇提着张萌的裙子入场这段好绝%23",
+          "hot": 336802
         },
         {
-          "title": "王俊凯王源易烊千玺快本2027回信",
-          "url": "https://s.weibo.com/weibo?q=%23王俊凯王源易烊千玺快本2027回信%23",
-          "hot": 276851
+          "title": "爸爸去哪儿杨阳洋官宣恋情",
+          "url": "https://s.weibo.com/weibo?q=%23爸爸去哪儿杨阳洋官宣恋情%23",
+          "hot": 334719
         }
       ]
     }
